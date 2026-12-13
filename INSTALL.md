@@ -1,21 +1,23 @@
 # M785 Control 導入・初期設定ガイド
 
-> `0.3.2 (10)` のソースコードと説明書は公開準備中です。新ソース一式自身での自動テスト・strict Release ビルド・多言語検証・C 構文チェックは実施済みですが、完成バイナリは未配布であり、Apple 公証・Gatekeeper 公証確認・別 Mac での初回導入検証および実機での物理受入は完了していません。現時点で試す場合は [BUILD.md](./BUILD.md) の手順でローカルビルドしてください。配布状況の詳細は [DISTRIBUTION.md](./DISTRIBUTION.md) を参照してください。
+> `0.3.3 (11)` 先行版（`v0.3.3-preview.1`）の導入・初期設定ガイドです。署名・公証済みの DMG / ZIP および MIT License のソースコードの入手先は [配布ページ](https://github.com/galaiworks/m785-control/releases/tag/v0.3.3-preview.1)（`galaiworks/m785-control`）です。`.app` 本体および配布用 DMG の双方で Apple 公証承認・staple・strict 署名検証・Gatekeeper 確認まで完了しています。手元でソースからビルドする場合は [BUILD.md](./BUILD.md)、配布方針の詳細は [DISTRIBUTION.md](./DISTRIBUTION.md) を参照してください。
 
-UGREEN M785DR 用の独立開発・非公式カスタマイズアプリの導入手順です（無料公開目標・課金/広告/サブスクリプションなし、メーカー製アプリ本体や他社ソースは非同梱、外部パッケージ依存なし）。
+UGREEN M785DR 用の独立開発・非公式カスタマイズアプリの導入手順です（無料・MIT License・課金/広告/サブスクリプションなし、メーカー製アプリ本体や他社ソースは非同梱、外部パッケージ依存なし）。
 
 ## 対応環境
 
-- **対象**: Apple シリコン（M シリーズ）Mac、macOS 14 以降、UGREEN M785DR（Bluetooth 接続）
-- **未検証・非保証**: Intel Mac、Windows、USB 受信機接続、他機種マウス
+- **対象・確認済み環境**: Apple シリコン（M シリーズ）Mac、macOS 14 以降、UGREEN M785DR（Bluetooth 接続）※実機 1 台で確認
+- **先行版での未検証項目**: 別 Mac での初回導入・動作、実ログアウト・再起動・スリープをまたぐ実機動作
+- **非対応・非保証**: Intel Mac、Windows、USB 受信機接続、他機種マウス
 
-## インストールと初期設定（現在の外部配布・ローカルビルド版）
+## インストールと初期設定（外部配布版・ローカルビルド版）
 
-1. 用意した `M785Control.app`（現時点ではローカルビルド品）を「アプリケーション」フォルダへ入れて起動します。起動がブロックされた場合は、署名・公証の状況を確認してください。
-2. macOS の Bluetooth 設定で UGREEN M785DR を接続します。
-3. アプリ内の「権限・設定管理」から、利用者本人が **アクセシビリティ** と **入力監視** の 2 権限を許可します（案内が出たらアプリを開き直します）。これら 2 権限は現在の外部配布版で必要であり、Mac App Store 版で同じ権限フローが使えるかは未検証です。
-4. 初回起動時はボタン変換がオフです。権限許可後に、利用者本人がアプリ内で変換をオンにしてください。
-5. ログイン時の自動起動と前回状態の復元は、必要な場合のみ利用者本人がオンにします（任意設定／opt-in）。
+1. [配布ページ](https://github.com/galaiworks/m785-control/releases/tag/v0.3.3-preview.1) から署名・公証済みの DMG または ZIP をダウンロードして展開するか、[BUILD.md](./BUILD.md) の手順でローカルビルドした `M785Control.app` を用意します。
+2. `M785Control.app` を「アプリケーション」フォルダへ入れて起動します。起動がブロックされた場合は、入手した配布物の署名・公証状況を確認してください。
+3. macOS の Bluetooth 設定で UGREEN M785DR を接続します。
+4. アプリ内の「権限・設定管理」から、利用者本人が **アクセシビリティ** と **入力監視** の 2 権限を許可します（案内が出たらアプリを開き直します）。これら 2 権限は現在の外部配布版で必要であり、Mac App Store での互換性は調査中です。
+5. 初回起動時はボタン変換がオフです。権限許可後に、利用者本人がアプリ内で変換をオンにしてください。
+6. ログイン時の自動起動と前回状態の復元は、必要な場合のみ利用者本人がオンにします（任意設定／opt-in）。
 
 ## 初期ボタン割当とポインター・スクロール設定
 
@@ -30,10 +32,10 @@ UGREEN M785DR 用の独立開発・非公式カスタマイズアプリの導入
 
 ### ポインター感度とスクロール
 
-- **ポインター感度（`0.10`〜`2.00`、`0.05` 刻み）**: 移動距離の厳密な倍率ではなく、対象マウスに対する OS 側のポインター感度係数として設定します（公開 IOKit 経由で対象デバイスのみに適用し、座標の強制書き換えは使用しません）。
-- **元値の復元**: `1.00` に戻すと元値の復元を試行します。正常終了・停止・スリープ時にも、対象デバイス・元値・自アプリの適用値が一致することを確認したうえで復元を試行します。ただし、強制終了や他アプリ・OS 設定変更との競合時まで含めた無条件の復元は保証しません。
-- **非対応モード・注意点**: 元の設定が非対応状態（0 以下、リニア、未知のモード）の場合はポインター調整のみ非対応エラーとなり、ボタン割り当ての常駐全体は停止しません。上げる側の上限挙動や未検証の操作感については [KNOWN_ISSUES.md](./KNOWN_ISSUES.md) を確認してください。
-- **スクロール倍率**: `0.25`〜`4.00`（従来通り）。
+- **ポインター感度（`0.10`〜`2.00`、`0.05` 刻み）**: 移動距離の厳密な倍率ではなく、対象マウスに対する OS 側のポインター感度係数として設定します（公開 IOKit 経由で対象デバイスのみに適用し、座標の強制書き換えは使用しません）。実機では `0.10` での低速化とクリック位置のずれ・引っ掛かりがないことを確認済みです。一方、環境によっては `2.00` が上限に飽和する場合があります（詳細は [KNOWN_ISSUES.md](./KNOWN_ISSUES.md)）。
+- **元値の復元**: `1.00` に戻すと元値の復元を試行します。正常終了・停止・スリープ時にも、対象デバイス・元値・自アプリの適用値が一致することを確認したうえで復元を試行します。ただし、強制終了や他アプリ・OS 設定変更との競合時まで含めた無条件の復元は保証しません（実ログアウト・再起動・スリープをまたぐ実機検証も未完です）。
+- **非対応モード**: 元の設定が非対応状態（0 以下、リニア、未知のモード）の場合はポインター調整のみ非対応エラーとなり、ボタン割り当ての常駐全体は停止しません。
+- **スクロール設定**: 倍率 `0.25`〜`4.00` および縦横反転に対応しています（`0.3.3 (11)` で非スムーズ縦横ホイールの二重適用を修正し、実機で反転成功を確認済みです）。
 
 ### 常駐と終了
 
@@ -50,8 +52,8 @@ UGREEN M785DR 用の独立開発・非公式カスタマイズアプリの導入
 
 ## English Summary
 
-- Source code and docs for `0.3.2 (10)` are in preparation for release; automated tests, strict release build, localization, and C syntax checks on the new export itself have been completed, while prebuilt binaries are not yet distributed pending Apple notarization, Gatekeeper verification, separate-Mac checks, and physical acceptance (build locally via `BUILD.md` for now; see `DISTRIBUTION.md`).
-- Targets Apple Silicon, macOS 14+, and UGREEN M785DR via Bluetooth (Intel, Windows, USB receivers, and other mice are unverified). Place `M785Control.app` in Applications and pair the mouse over Bluetooth.
-- The current external build requires user-granted Accessibility and Input Monitoring permissions (Mac App Store compatibility of this flow is unverified). Conversion starts off, and launch-at-login and state restoration are opt-in.
-- New-install defaults (wheel = Mission Control, rear thumb = Back, front thumb = Close `Cmd+W`, normal left/right clicks) preserve existing settings, except legacy pointer values in `(2.00, 4.00]` are clamped to `2.00` on launch. Pointer sensitivity (`0.10`–`2.00`, step `0.05`) is a target-only sensitivity factor via public IOKit (no coordinate warping) with verified restoration on `1.00`, quit, stop, or sleep (unconditional recovery after force-quit/conflicts is not guaranteed; see `KNOWN_ISSUES.md`). Scroll remains `0.25`–`4.00`.
-- Closing the window keeps the app in the menu bar until explicit Quit. To uninstall: turn off launch-at-login, quit explicitly (check pointer settings if a restore failure is shown), revoke both permissions, move the app to Trash, and only after verifying exit/restoration optionally remove settings and `pointer-recovery.json` (never delete the journal while running).
+- Installation guide for `0.3.3 (11)` preview (`v0.3.3-preview.1`). Both `.app` and distribution DMG have passed Apple notarization (Accepted, no issues), stapling, strict signing, and Gatekeeper checks. Obtain the signed, notarized DMG/ZIP packages or MIT source from the `galaiworks/m785-control` release page, or build locally via `BUILD.md`.
+- Verified on one Apple Silicon Mac (macOS 14+) with UGREEN M785DR over Bluetooth; separate-Mac, real logout/reboot, and sleep/wake tests are pending, and Intel/Windows/USB/other mice are unverified.
+- Copy `M785Control.app` to Applications, pair the mouse over Bluetooth, grant Accessibility and Input Monitoring in-app (required for external builds; Mac App Store compatibility is under investigation), and enable conversion manually (off by default; launch-at-login and state restoration are opt-in).
+- Pointer sensitivity (`0.10`–`2.00`, step `0.05`) is a target-only OS sensitivity factor via public IOKit (no coordinate warping; `0.10` slowdown without offset/stutter confirmed on real hardware; `2.00` may saturate on some setups) with verified restore attempts on `1.00`, quit, stop, or sleep. Scroll (`0.25`–`4.00`) and reversal include the `0.3.3 (11)` non-smooth wheel fix.
+- To uninstall: turn off launch-at-login, quit explicitly, revoke both permissions, trash `M785Control.app`, and only after confirming exit/restoration optionally delete settings and `pointer-recovery.json` (never while running).
