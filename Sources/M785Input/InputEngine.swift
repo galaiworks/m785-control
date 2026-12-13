@@ -386,9 +386,13 @@ import M785Core
             return nil
         }
         let axes: [(CGEventField, CGEventField)] = [(.scrollWheelEventDeltaAxis1, .scrollWheelEventDeltaAxis2), (.scrollWheelEventPointDeltaAxis1, .scrollWheelEventPointDeltaAxis2), (.scrollWheelEventFixedPtDeltaAxis1, .scrollWheelEventFixedPtDeltaAxis2)]
-        for (vertical, horizontal) in axes {
+        // lineの書込はpoint/fixedも更新するため、全表現の元値を読んでから一度だけ変換する。
+        let transformed = axes.map { vertical, horizontal in
             let result = ScrollTransformer.transform(x: event.getDoubleValueField(horizontal), y: event.getDoubleValueField(vertical), settings: settings)
-            event.setDoubleValueField(vertical, value: result.y); event.setDoubleValueField(horizontal, value: result.x)
+            return (vertical: vertical, horizontal: horizontal, x: result.x, y: result.y)
+        }
+        for delta in transformed {
+            event.setDoubleValueField(delta.vertical, value: delta.y); event.setDoubleValueField(delta.horizontal, value: delta.x)
         }
         return Unmanaged.passUnretained(event)
     }
