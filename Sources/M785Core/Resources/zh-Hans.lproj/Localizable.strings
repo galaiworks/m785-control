@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>0.25×（ゆっくり）</key>
+	<string>0.25×（较慢）</string>
+	<key>1.00× に戻す</key>
+	<string>恢复为 1.00×</string>
+	<key>4.00×（速い）</key>
+	<string>4.00×（较快）</string>
+	<key>JSON をインポート…</key>
+	<string>导入 JSON…</string>
+	<key>JSON を書き出し…</key>
+	<string>导出 JSON…</string>
+	<key>M785 Control は起動時に権限を自動要求しません。変換や入力確認を使う場合にのみ、下のボタンからユーザーご自身で許可してください。</key>
+	<string>M785 Control 启动时不会自动请求权限。仅在使用转换或输入确认时，请通过下方按钮由您自行授予权限。</string>
+	<key>M785DR と一致した入力</key>
+	<string>与 M785DR 匹配的输入</string>
+	<key>M785DR のボタン入力を識別して診断・変換するために必要です。</key>
+	<string>用于识别 M785DR 的按钮输入以进行诊断和转换。</string>
+	<key>M785DR 接続中</key>
+	<string>M785DR 已连接</string>
+	<key>M785DR 未接続</key>
+	<string>M785DR 未连接</string>
+	<key>M785DRが切断されました。</key>
+	<string>M785DR 已断开连接。</string>
+	<key>M785DRの接続を待っています</key>
+	<string>正在等待连接 M785DR</string>
+	<key>M785DRを{0}台認識しました。</key>
+	<string>已识别 {0} 台 M785DR。</string>
+	<key>Macへのログイン時にM785 Controlを起動します。macOSで承認が必要な場合は、ログイン項目の設定で許可してください。権限は自動承認されません。</key>
+	<string>在登录 Mac 时启动 M785 Control。如果 macOS 需要批准，请在登录项设置中允许。权限不会自动获得批准。</string>
+	<key>Mission Controlや音量調整などmacOSのシステム機能を実行します。例：デスクトップ表示やミュート切替。</key>
+	<string>执行 Mission Control、音量调节等 macOS 系统功能。例如：显示桌面或切换静音。</string>
+	<key>UGREENマウスのOS側の感度を調整します。小さくすると遅くなり、1.00で元の感度に戻ります。移動距離の厳密な倍率ではありません。</key>
+	<string>调整 UGREEN 鼠标的系统端灵敏度。数值越小速度越慢，设为 1.00 可恢复原始灵敏度。这并非移动距离的严格倍率。</string>
+	<key>macOS 側で受け取った移動量に掛けるソフトウェア倍率です。マウス本体のハードウェア DPI 設定とは異なります。</key>
+	<string>应用于 macOS 端接收到的移动量的软件倍率，与鼠标本体的硬件 DPI 设置不同。</string>
+	<key>macOS 権限の設定</key>
+	<string>macOS 权限设置</string>
+	<key>{0} を開く</key>
+	<string>打开 {0}</string>
+	<key>{0} 項目</key>
+	<string>{0} 项</string>
+	<key>{0}の{1}を入力キューへ送信要求しました。</key>
+	<string>已请求将 {0} 的 {1} 发送至输入队列。</string>
+	<key>{0}の{1}イベントを生成できませんでした。</key>
+	<string>无法生成 {0} 的 {1} 事件。</string>
+	<key>{0}（ボタン {1}）</key>
+	<string>{0}（按钮 {1}）</string>
+	<key>「{0}」のプロファイルはすでに存在するため選択しました。</key>
+	<string>“{0}”的配置文件已存在，已为您选中。</string>
+	<key>「{0}」のプロファイルを追加しました。</key>
+	<string>已添加“{0}”的配置文件。</string>
+	<key>「{0}」の内容で現在の設定を置き換えて保存します。</key>
+	<string>将使用“{0}”的内容替换当前设置并保存。</string>
+	<key>あり</key>
+	<string>有</string>
+	<key>いま押したボタン</key>
+	<string>刚刚按下的按钮</string>
+	<key>いま押したボタンの確認</key>
+	<string>确认刚刚按下的按钮</string>
+	<key>いま押したボタン（対象機器の押下のみ記録）</key>
+	<string>刚刚按下的按钮（仅记录目标设备的按下事件）</string>
+	<key>ここでの表示はお使いの Mac で現在取得できている診断状態のみを示します。未接続時や権限未許可時は変換を実行せず、実機動作の確認を自動で完了扱いにしません。</key>
+	<string>此处仅显示当前在您的 Mac 上获取到的诊断状态。未连接或未授予权限时不会执行转换，也不会自动将实机运行确认视为已完成。</string>
+	<key>ここは編集対象です。アプリ別の割り当ては、そのアプリを前面にしたときに適用されます。</key>
+	<string>此处为当前编辑对象。按应用的分配会在该应用处于前台时生效。</string>
+	<key>このmacOSではアプリ一覧の起動方法を確認できません。</key>
+	<string>无法在此 macOS 上确认打开应用列表的方式。</string>
+	<key>このアクションメニューはボタンまたはジェスチャーに割り当て中のため削除できません。</key>
+	<string>此操作菜单已分配给按钮或手势，无法删除。</string>
+	<key>このエンジンは操作テストに対応していません。</key>
+	<string>此引擎不支持操作测试。</string>
+	<key>このテストはマウス本体の入力を検証しません。</key>
+	<string>此测试不会验证鼠标本体的输入。</string>
+	<key>このボタンの受信を確認できませんでした（未受信）。</key>
+	<string>未能确认此按键的接收情况（未接收）。</string>
+	<key>このボタンを割り当て画面で開く</key>
+	<string>在分配界面中打开此按钮</string>
+	<key>このボタンを押しても何も実行しません。例：誤操作しやすいボタンを無効化する。</key>
+	<string>按下此按钮时不执行任何操作。例如：禁用容易误触的按钮。</string>
+	<key>このボタン入力を無効化します。</key>
+	<string>禁用此按钮输入。</string>
+	<key>この設定は対象アプリを前面にしたときに適用されます</key>
+	<string>此设置将在目标应用处于前台时生效</string>
+	<key>この設定ファイルのバージョンには対応していません。</key>
+	<string>不支持此配置文件版本。</string>
+	<key>すべてのアプリ</key>
+	<string>所有应用</string>
+	<key>すべてのプロファイルと割り当てを初期状態（変換無効）に戻して保存します。</key>
+	<string>将所有配置文件和分配恢复为初始状态（转换已禁用）并保存。</string>
+	<key>すべての保存とインポートは検証を通過した場合のみ反映されます。ネットワーク送信やクラウド同期は行いません。</key>
+	<string>所有保存和导入仅在通过验证后才会生效。不进行网络传输或云端同步。</string>
+	<key>そのまま通過した入力</key>
+	<string>原样透传的输入</string>
+	<key>なし</key>
+	<string>无</string>
+	<key>まだ対象機器からのボタン押下は検出されていません。</key>
+	<string>尚未检测到来自目标设备的按钮按下。</string>
+	<key>アイコン</key>
+	<string>图标</string>
+	<key>アクションメニュー</key>
+	<string>操作菜单</string>
+	<key>アクションメニュー {0}</key>
+	<string>操作菜单 {0}</string>
+	<key>アクションメニュー {0}（{1}項目）</key>
+	<string>操作菜单 {0}（{1} 项）</string>
+	<key>アクションメニューがありません</key>
+	<string>没有操作菜单</string>
+	<key>アクションメニュー編集</key>
+	<string>编辑操作菜单</string>
+	<key>アクションメニュー（放射メニュー）</key>
+	<string>操作菜单（放射菜单）</string>
+	<key>アクション種類</key>
+	<string>操作类型</string>
+	<key>アクション種類のヘルプ</key>
+	<string>操作类型帮助</string>
+	<key>アクション種類ガイド</key>
+	<string>操作类型指南</string>
+	<key>アクセシビリティ</key>
+	<string>辅助功能</string>
+	<key>アクセシビリティ / 入力監視</key>
+	<string>辅助功能 / 输入监控</string>
+	<key>アプリのウィンドウ一覧</key>
+	<string>应用窗口列表</string>
+	<key>アプリを選択</key>
+	<string>选择应用</string>
+	<key>アプリを選択…</key>
+	<string>选择应用…</string>
+	<key>アプリ一覧</key>
+	<string>应用列表</string>
+	<key>アプリ内の表示言語を変更します。マウスの割り当ては変わりません。</key>
+	<string>更改应用内的显示语言。鼠标分配不会改变。</string>
+	<key>アプリ別プロファイルを追加</key>
+	<string>添加应用专属配置文件</string>
+	<key>アプリ起動</key>
+	<string>启动应用</string>
+	<key>イベントログはまだありません。「入力確認（変換オフ）」を押すと対象機器の診断イベントが表示されます。</key>
+	<string>暂无事件日志。点击“输入确认（转换关闭）”即可显示目标设备的诊断事件。</string>
+	<key>イベント送信</key>
+	<string>发送事件</string>
+	<key>インポート対象の JSON を読み込めませんでした: {0}</key>
+	<string>无法读取要导入的 JSON：{0}</string>
+	<key>ウィンドウが手動で閉じられました。</key>
+	<string>窗口已被手动关闭。</string>
+	<key>ウィンドウを閉じてもメニューバーに常駐します。</key>
+	<string>关闭窗口后仍会常驻在菜单栏中。</string>
+	<key>ウィンドウ一覧</key>
+	<string>窗口列表</string>
+	<key>ウィンドウ一覧の表示を確認してください。</key>
+	<string>请确认窗口列表是否已显示。</string>
+	<key>エンジン状態</key>
+	<string>引擎状态</string>
+	<key>カーソル位置に円形メニューを開き、項目クリックで操作を実行します。外側クリックやEscキーで取り消せます。</key>
+	<string>在光标位置打开圆形菜单，点击项目即可执行操作。点击外部或按 Esc 键可取消。</string>
+	<key>キャンセル</key>
+	<string>取消</string>
+	<key>キャンセル（Esc）</key>
+	<string>取消（Esc）</string>
+	<key>キー{0}</key>
+	<string>键 {0}</string>
+	<key>キー解放に失敗しました（キーコード: {0}）。</key>
+	<string>释放按键失败（键码：{0}）。</string>
+	<key>クリック</key>
+	<string>点击</string>
+	<key>グローバル設定（すべてのアプリ）は削除できません。</key>
+	<string>无法删除全局设置（所有应用）。</string>
+	<key>コピー</key>
+	<string>复制</string>
+	<key>サイドボタンの解放機器を確認できなかったため、操作設定を停止しました。</key>
+	<string>未能确认侧键松开事件的来源设备，已停止操作映射。</string>
+	<key>システム操作</key>
+	<string>系统操作</string>
+	<key>システム設定で承認が必要です</key>
+	<string>需要在“系统设置”中批准</string>
+	<key>システム設定を開く</key>
+	<string>打开系统设置</string>
+	<key>ショートカット</key>
+	<string>快捷键</string>
+	<key>ショートカットの設定が不正です。</key>
+	<string>快捷键设置无效。</string>
+	<key>ショートカットを記録</key>
+	<string>录制快捷键</string>
+	<key>ジェスチャーの距離は5〜500です。</key>
+	<string>手势距离范围为 5 至 500。</string>
+	<key>ジェスチャーはボタンに直接設定してください。</key>
+	<string>请将手势直接分配给按钮。</string>
+	<key>スクロール・ポインター</key>
+	<string>滚动与指针</string>
+	<key>スクロール・ポインター（{0}）</key>
+	<string>滚动与指针（{0}）</string>
+	<key>スクロール倍率</key>
+	<string>滚动倍率</string>
+	<key>スクロール設定</key>
+	<string>滚动设置</string>
+	<key>スリープ前に有効だった割り当ては復帰後に再開します。</key>
+	<string>睡眠前处于启用状态的分配会在唤醒后恢复。</string>
+	<key>ソフト倍率</key>
+	<string>软件倍率</string>
+	<key>デスクトップを表示</key>
+	<string>显示桌面</string>
+	<key>ハードウェア DPI 切替</key>
+	<string>硬件 DPI 切换</string>
+	<key>ファームウェア更新</key>
+	<string>固件更新</string>
+	<key>プロファイルが重複しています。</key>
+	<string>配置文件重复。</string>
+	<key>プロファイルは最大 {0} 件まで作成できます。</key>
+	<string>最多可创建 {0} 个配置文件。</string>
+	<key>プロファイルを作成するアプリケーション（.app）を選択してください。</key>
+	<string>请选择要创建配置文件的应用程序（.app）。</string>
+	<key>プロファイル名</key>
+	<string>配置文件名称</string>
+	<key>プロファイル名または速度の設定が不正です。</key>
+	<string>配置文件名称或速度设置无效。</string>
+	<key>プロファイル名を入力してください。</key>
+	<string>请输入配置文件名称。</string>
+	<key>プロファイル名を変更</key>
+	<string>重命名配置文件</string>
+	<key>プロファイル（{0}/{1}）</key>
+	<string>配置文件（{0}/{1}）</string>
+	<key>ページBへ</key>
+	<string>前往页面 B</string>
+	<key>ホイールの操作をテスト</key>
+	<string>测试滚轮操作</string>
+	<key>ボタン {0}</key>
+	<string>按钮 {0}</string>
+	<key>ボタン{0}: 前面={1} / 設定={2} / 操作={3} / 反復={4}</key>
+	<string>按钮 {0}：前台={1} / 配置={2} / 操作={3} / 重复={4}</string>
+	<key>ボタン{0}の押下を検出しました。</key>
+	<string>检测到按下按钮 {0}。</string>
+	<key>ボタン{0}の操作をテスト</key>
+	<string>测试按钮 {0} 操作</string>
+	<key>ボタンを押しながらマウスを上下左右に動かして別々の操作を呼び出します。例：上でMission Control、左右でスペース切替。</key>
+	<string>按住按钮并向上下左右移动鼠标以触发不同操作。例如：向上打开 Mission Control，向左或向右切换空间。</string>
+	<key>ボタン一覧（1〜8）</key>
+	<string>按钮列表（1–8）</string>
+	<key>ボタン割り当て</key>
+	<string>按钮分配</string>
+	<key>ボタン割り当てとスクロール変換が有効です（VID 0x32C2 / PID 0x0012）</key>
+	<string>按钮分配与滚动转换已启用（VID 0x32C2 / PID 0x0012）</string>
+	<key>ボタン割り当てのキー送信・システム操作の実行に必要です。</key>
+	<string>用于执行按钮分配的按键发送与系统操作。</string>
+	<key>ボタン本来の標準動作をそのまま通します。例：進む・戻るや中クリックを既定のまま使う。</key>
+	<string>保持按钮原有的默认操作。例如：按默认方式使用前进、返回或中键点击。</string>
+	<key>ボタン番号を調べる入力確認を停止します。</key>
+	<string>停止用于查看按钮编号的输入确认。</string>
+	<key>ボタン識別番号: {0}（プロファイル: {1}）</key>
+	<string>按钮识别编号：{0}（配置文件：{1}）</string>
+	<key>ボタン選択ガイド</key>
+	<string>按钮选择指南</string>
+	<key>ポインター補正を停止しました。設定を変更して再試行してください。</key>
+	<string>指针校正已停止。请更改设置后重试。</string>
+	<key>ポインター速度</key>
+	<string>指针速度</string>
+	<key>ポインター速度を元に戻しました。</key>
+	<string>已恢复原始指针速度。</string>
+	<key>ポインター速度を適用しました。</key>
+	<string>已应用指针速度。</string>
+	<key>ポインター速度を適用できませんでした。設定または競合を確認してください。</key>
+	<string>无法应用指针速度。请检查设置或冲突。</string>
+	<key>ポインター速度（ソフト倍率）</key>
+	<string>指针速度（软件倍率）</string>
+	<key>マウスの割り当てを有効にしたまま確認できます。</key>
+	<string>可在保持鼠标按键分配启用的情况下进行确认。</string>
+	<key>マウスボタン</key>
+	<string>鼠标按钮</string>
+	<key>マウスボタン {0}</key>
+	<string>鼠标按钮 {0}</string>
+	<key>マウスボタンは1〜8を指定してください。</key>
+	<string>鼠标按钮请指定 1 至 8。</string>
+	<key>マウス本来の標準動作をそのまま実行します。</key>
+	<string>按鼠标原有的默认操作执行。</string>
+	<key>メニューの参照または入れ子が不正です。</key>
+	<string>菜单引用或嵌套无效。</string>
+	<key>メニューの名前は1〜24文字です。</key>
+	<string>菜单名称长度为 1 至 24 个字符。</string>
+	<key>メニューは重複のない2〜8項目です。</key>
+	<string>菜单须包含 2 至 8 个不重复的项目。</string>
+	<key>メニューを削除</key>
+	<string>删除菜单</string>
+	<key>メニュー一覧</key>
+	<string>菜单列表</string>
+	<key>メニュー数または識別子が不正です。</key>
+	<string>菜单数量或标识符无效。</string>
+	<key>ログイン時に起動</key>
+	<string>登录时启动</string>
+	<key>ログイン時の起動設定を変更できませんでした: {0}</key>
+	<string>无法更改登录时启动设置：{0}</string>
+	<key>ログイン項目の状態</key>
+	<string>登录项状态</string>
+	<key>ログイン項目の設定を開く</key>
+	<string>打开登录项设置</string>
+	<key>・</key>
+	<string>·</string>
+	<key>・本アプリは完全ローカルで動作し、外部サーバーへの通信やクラウドアカウント連携を行いません。</key>
+	<string>· 本应用完全在本地运行，不与外部服务器通信，也不关联云端账号。</string>
+	<key>・複数 PC 間の自動切替（Flow 相当）や機械式ホイールのハードウェア制御は、この Mac 単体での同等動作を保証しません。</key>
+	<string>· 多台 PC 间自动切换（类似 Flow）及机械滚轮的硬件控制，不保证在此单台 Mac 上具有同等效果。</string>
+	<key>一時停止中</key>
+	<string>已暂停</string>
+	<key>上</key>
+	<string>上</string>
+	<key>上書きしてインポート</key>
+	<string>覆盖并导入</string>
+	<key>下</key>
+	<string>下</string>
+	<key>不足: {0}</key>
+	<string>缺少：{0}</string>
+	<key>中央クリック（仮）</key>
+	<string>中键点击（暂定）</string>
+	<key>今すぐ更新</key>
+	<string>立即刷新</string>
+	<key>何もしない</key>
+	<string>无操作</string>
+	<key>保存先パス</key>
+	<string>保存路径</string>
+	<key>保持中アクション</key>
+	<string>进行中的操作</string>
+	<key>入力を確認しています</key>
+	<string>正在确认输入</string>
+	<key>入力監視</key>
+	<string>输入监控</string>
+	<key>入力監視が繰り返し停止したため、一時停止しました。</key>
+	<string>因输入监控反复中断，已暂停。</string>
+	<key>入力監視を再開しました。</key>
+	<string>已恢复输入监控。</string>
+	<key>入力監視を開始できません。権限を確認してください。</key>
+	<string>无法启动输入监控，请检查权限。</string>
+	<key>入力確認のヘルプ</key>
+	<string>输入确认帮助</string>
+	<key>入力確認はボタンの番号を調べるための機能で、割り当てを実行しません。割り当てを試すには右上の「変換」を有効にしてください。</key>
+	<string>输入确认仅用于查看按钮编号，不会执行分配。如需测试分配，请开启右上角的“转换”。</string>
+	<key>入力確認は番号の識別だけです。割り当てを試すには右上の「変換」を有効にしてください。</key>
+	<string>输入确认仅用于识别编号。如需测试分配，请开启右上角的“转换”。</string>
+	<key>入力確認を停止</key>
+	<string>停止输入确认</string>
+	<key>入力確認中（変換オフ）</key>
+	<string>正在输入确认（转换关闭）</string>
+	<key>入力確認（変換オフ）</key>
+	<string>输入确认（转换关闭）</string>
+	<key>共通設定1件を含め、プロファイルは32件まで設定できます。</key>
+	<string>包含 1 个通用设置在内，最多可设置 32 个配置文件。</string>
+	<key>共通設定を使う</key>
+	<string>使用通用设置</string>
+	<key>再生 / 一時停止</key>
+	<string>播放 / 暂停</string>
+	<key>再読み込み</key>
+	<string>重新加载</string>
+	<key>初期設定に戻しますか？</key>
+	<string>确定要恢复初始设置吗？</string>
+	<key>初期設定に戻す</key>
+	<string>恢复初始设置</string>
+	<key>初期設定へ戻しました（変換は無効です）。</key>
+	<string>已恢复为初始设置（转换已禁用）。</string>
+	<key>判定距離（しきい値）</key>
+	<string>触发距离（阈值）</string>
+	<key>別のマウスボタン入力として動作させます。例：サイドボタンに中クリックや右クリックを割り当てる。</key>
+	<string>作为其他鼠标按钮输入运行。例如：将中键点击或右键点击分配给侧键。</string>
+	<key>利用可能なアクションメニューがありません。</key>
+	<string>没有可用的操作菜单。</string>
+	<key>削除</key>
+	<string>删除</string>
+	<key>前回有効だった割り当てだけを起動時に再開します。明示的に停止した場合、入力確認中、権限がない場合、設定が壊れている場合は自動で有効にしません。</key>
+	<string>仅在启动时恢复上次处于启用状态的分配。如果您曾手动停止、正在进行输入检测、缺少权限或配置已损坏，则不会自动启用。</string>
+	<key>割り当てが有効です。ボタンを押すと設定した操作を実行します。</key>
+	<string>分配已启用。按下按钮即可执行已设置的操作。</string>
+	<key>割り当て動作中</key>
+	<string>分配运行中</string>
+	<key>右</key>
+	<string>右</string>
+	<key>右の操作スペース</key>
+	<string>右侧空间</string>
+	<key>右クリック（仮）</key>
+	<string>右键点击（暂定）</string>
+	<key>合成イベント: phase={0} code={1} chars={2} flags={3}</key>
+	<string>合成事件：phase={0} code={1} chars={2} flags={3}</string>
+	<key>合成キーとボタンを解放し、すべての入力を通常動作へ戻しました。</key>
+	<string>已释放合成按键与按钮，并将所有输入恢复为默认操作。</string>
+	<key>合成キーを解放できなかったため、操作設定を停止しました。</key>
+	<string>由于无法释放合成按键，已停止操作设置。</string>
+	<key>名前を反映</key>
+	<string>应用名称</string>
+	<key>名前を変更</key>
+	<string>重命名</string>
+	<key>変換: オフ</key>
+	<string>转换：关闭</string>
+	<key>変換: 一時停止</key>
+	<string>转换：已暂停</string>
+	<key>変換: 有効</key>
+	<string>转换：已启用</string>
+	<key>変換を一時停止</key>
+	<string>暂停转换</string>
+	<key>変換を停止</key>
+	<string>停止转换</string>
+	<key>変換を有効にする</key>
+	<string>启用转换</string>
+	<key>変換有効</key>
+	<string>转换已启用</string>
+	<key>変更</key>
+	<string>更改</string>
+	<key>実行</key>
+	<string>执行</string>
+	<key>実行中の複数操作は一時停止や中断操作でキャンセルできます。待ち時間は {0}〜{1} ms で指定します。</key>
+	<string>运行中的组合操作可通过暂停或中断操作取消。等待时间可指定为 {0}–{1} ms。</string>
+	<key>対象: {0}</key>
+	<string>目标：{0}</string>
+	<key>対象一致数</key>
+	<string>目标匹配数</string>
+	<key>対象機器だけの操作設定を開始しました。</key>
+	<string>已启动仅针对目标设备的操作映射。</string>
+	<key>左</key>
+	<string>左</string>
+	<key>左の操作スペース</key>
+	<string>左侧空间</string>
+	<key>左クリック（仮）</key>
+	<string>左键点击（暂定）</string>
+	<key>待ち時間は0〜2000ミリ秒です。</key>
+	<string>等待时间范围为 0 至 2000 毫秒。</string>
+	<key>待機: {0} ms</key>
+	<string>等待：{0} ms</string>
+	<key>感度係数</key>
+	<string>灵敏度系数</string>
+	<key>戻る</key>
+	<string>返回</string>
+	<key>戻るの操作をテスト</key>
+	<string>测试返回操作</string>
+	<key>戻る操作の受信を確認できませんでした（未受信）。</key>
+	<string>未能确认返回操作的接收情况（未接收）。</string>
+	<key>戻る操作を受信しました。</key>
+	<string>已接收到返回操作。</string>
+	<key>手順 {0}</key>
+	<string>步骤 {0}</string>
+	<key>手順を追加</key>
+	<string>添加步骤</string>
+	<key>手順一覧（{0}/{1}）</key>
+	<string>步骤列表（{0}/{1}）</string>
+	<key>押しながら動かす</key>
+	<string>按住移动</string>
+	<key>押しながら動かす（ジェスチャー）</key>
+	<string>按住移动（手势）</string>
+	<key>押下</key>
+	<string>按下</string>
+	<key>押下・待機中の処理数</key>
+	<string>按下与等待中的任务数</string>
+	<key>指定したアプリを起動または最前面に切り替えます。例：ブラウザやメモアプリを一押しで開く。</key>
+	<string>启动指定应用或将其切换至前台。例如：一键打开浏览器或备忘录应用。</string>
+	<key>指定した修飾キーとキーの組み合わせを送信します。例：⌘+Cでコピー、⌘+Shift+4で画面撮影。</key>
+	<string>发送指定的修饰键与按键组合。例如：⌘+C 复制，⌘+Shift+4 截屏。</string>
+	<key>接続中</key>
+	<string>已连接</string>
+	<key>接続状態</key>
+	<string>连接状态</string>
+	<key>操作の入れ子は4階層までです。</key>
+	<string>操作嵌套最多支持 4 层。</string>
+	<key>操作の動作テスト</key>
+	<string>操作行为测试</string>
+	<key>操作の動作テストを開く</key>
+	<string>打开操作行为测试</string>
+	<key>操作テストの前提条件を満たしていません。</key>
+	<string>未满足操作测试的前提条件。</string>
+	<key>操作テストの送信要求: {0}件、生成失敗: {1}件</key>
+	<string>操作测试发送请求：{0} 条，生成失败：{1} 条</string>
+	<key>操作テスト用のイベントを生成できません。</key>
+	<string>无法生成用于操作测试的事件。</string>
+	<key>新しいメニューを作成</key>
+	<string>新建菜单</string>
+	<key>方向: {0}</key>
+	<string>方向：{0}</string>
+	<key>既存設定ファイルを保護しています</key>
+	<string>正在保护现有配置文件</string>
+	<key>既定（削除不可）</key>
+	<string>默认（不可删除）</string>
+	<key>日本語</key>
+	<string>日本語</string>
+	<key>書き出しに失敗しました: {0}</key>
+	<string>导出失败：{0}</string>
+	<key>最近の診断イベント（{0} 件）</key>
+	<string>最近的诊断事件（{0} 条）</string>
+	<key>未接続</key>
+	<string>未连接</string>
+	<key>未登録</key>
+	<string>未注册</string>
+	<key>未確認のため操作非対応</key>
+	<string>未经确认，暂不支持操作</string>
+	<key>未確認のハードウェア機能と対応範囲</key>
+	<string>未经确认的硬件功能与支持范围</string>
+	<key>未許可</key>
+	<string>未允许</string>
+	<key>検証ページ {0}</key>
+	<string>验证页面 {0}</string>
+	<key>標準メニューを作成</key>
+	<string>创建标准菜单</string>
+	<key>標準名（仮）: 1〜3 / 番号: 4〜8</key>
+	<string>默认名称（暂定）：1–3 / 编号：4–8</string>
+	<key>権限の設定が必要です</key>
+	<string>需要配置权限</string>
+	<key>権限・設定管理</key>
+	<string>权限与设置管理</string>
+	<key>権限・設定管理・対応範囲</key>
+	<string>权限、设置管理与支持范围</string>
+	<key>権限状態</key>
+	<string>权限状态</string>
+	<key>横スクロールの方向を反転する</key>
+	<string>反转水平滚动方向</string>
+	<key>機器: {0}</key>
+	<string>设备：{0}</string>
+	<key>消音</key>
+	<string>静音</string>
+	<key>滑らかスクロールを有効にする</key>
+	<string>启用平滑滚动</string>
+	<key>照合</key>
+	<string>匹配</string>
+	<key>物理ボタンを押さずに、設定した操作のOS受信を確認します。</key>
+	<string>无需按下物理按键，即可确认操作系统对已配置操作的接收情况。</string>
+	<key>物理配置の推測は行わず、対象機器の押下検出時に番号を強調表示します。</key>
+	<string>不推测物理按键位置，仅在检测到目标设备按下时高亮显示编号。</string>
+	<key>状態: {0}（変換を有効にするまで全ボタンは通常動作です）</key>
+	<string>状态：{0}（在启用转换前，所有按钮均保持默认操作）</string>
+	<key>現在の変換（割り当ての実行）を停止します。</key>
+	<string>停止当前的转换（分配执行）。</string>
+	<key>現在の設定で上書き保存</key>
+	<string>使用当前设置覆盖保存</string>
+	<key>現在の設定に検証エラーがあるため書き出せません: {0}</key>
+	<string>当前设置存在验证错误，无法导出：{0}</string>
+	<key>現在の設定を保存しました。</key>
+	<string>已保存当前设置。</string>
+	<key>画面を撮影</key>
+	<string>截屏</string>
+	<key>登録先を確認できません。オンにすると登録を試みます。</key>
+	<string>无法确认注册目标。开启后将尝试注册。</string>
+	<key>登録済み</key>
+	<string>已注册</string>
+	<key>確認不可</key>
+	<string>无法确认</string>
+	<key>简体中文</key>
+	<string>简体中文</string>
+	<key>範囲を選んでスクリーンショット</key>
+	<string>选定区域截屏</string>
+	<key>約0.5秒ごとに状態を更新します。入力確認は識別のみ（変換オフ）、割り当てのテストは右上の「変換」を有効にして行います。</key>
+	<string>约每 0.5 秒更新一次状态。输入确认仅用于识别（转换关闭）；如需测试分配，请开启右上角的“转换”。</string>
+	<key>終了</key>
+	<string>退出</string>
+	<key>編集中プロファイル: {0}</key>
+	<string>正在编辑配置文件：{0}</string>
+	<key>編集中プロファイルのヘルプ</key>
+	<string>正在编辑配置文件的帮助</string>
+	<key>縦スクロールの方向を反転する</key>
+	<string>反转垂直滚动方向</string>
+	<key>自動起動・常駐</key>
+	<string>自动启动与常驻</string>
+	<key>自己確認に未対応のアクションです: {0}</key>
+	<string>自检不支持此操作：{0}</string>
+	<key>自己確認の送信要求が失敗しました（送信 {0}件 / 失敗 {1}件）。</key>
+	<string>自检发送请求失败（发送 {0} 条 / 失败 {1} 条）。</string>
+	<key>自己確認はキャンセルされました。</key>
+	<string>自检已取消。</string>
+	<key>自己確認は拒否されました: {0}</key>
+	<string>自检被拒绝：{0}</string>
+	<key>自己確認ウィンドウで戻る操作の受信を確認しました。</key>
+	<string>已在自检窗口中确认接收到返回操作。</string>
+	<key>自己確認ウィンドウで閉じる操作の受信を確認しました。</key>
+	<string>已在自检窗口中确认接收到关闭操作。</string>
+	<key>自己確認ウィンドウの閉鎖を確認しました。</key>
+	<string>已确认自检窗口已关闭。</string>
+	<key>表示するメニュー</key>
+	<string>要显示的菜单</string>
+	<key>表示名</key>
+	<string>显示名称</string>
+	<key>表示言語</key>
+	<string>显示语言</string>
+	<key>複数のキー入力や待機を最大16操作まで順番に自動実行します。例：全選択→コピー→別タブへ移動を連続実行する。</key>
+	<string>按顺序自动执行最多 16 项按键输入或等待操作。例如：连续执行全选→复制→切换到其他标签页。</string>
+	<key>複数の操作（{0}手順）</key>
+	<string>组合操作（{0} 步）</string>
+	<key>複数の操作（シーケンス）</key>
+	<string>组合操作（序列）</string>
+	<key>複数操作は1〜16手順です。</key>
+	<string>组合操作须包含 1 至 16 步。</string>
+	<key>複数操作は展開後16操作・合計待ち時間32秒までです。</key>
+	<string>组合操作展开后最多 16 项操作，总等待时间不超过 32 秒。</string>
+	<key>要確認</key>
+	<string>待确认</string>
+	<key>解放</key>
+	<string>松开</string>
+	<key>解放入力の機器を確認できなかったため、操作設定を停止しました。</key>
+	<string>未能确认松开输入事件的来源设备，已停止操作映射。</string>
+	<key>記録をキャンセル</key>
+	<string>取消录制</string>
+	<key>記録ボタンを押した間だけこの画面でキーコードと修飾キーを取得します。</key>
+	<string>仅在按下录制按钮期间，于此界面获取键码与修饰键。</string>
+	<key>設定 JSON を読み込む</key>
+	<string>加载设置 JSON</string>
+	<key>設定したいキーの組み合わせを押してください（Esc でキャンセル）。</key>
+	<string>请按下要设置的按键组合（按 Esc 取消）。</string>
+	<key>設定の反映に失敗しました: {0}</key>
+	<string>应用设置失败：{0}</string>
+	<key>設定の検証に失敗しました: {0}</key>
+	<string>设置验证失败：{0}</string>
+	<key>設定を JSON として書き出す</key>
+	<string>将设置导出为 JSON</string>
+	<key>設定をインポートして保存しました。</key>
+	<string>已导入并保存设置。</string>
+	<key>設定をインポートしますか？</key>
+	<string>确定要导入设置吗？</string>
+	<key>設定を保存</key>
+	<string>保存设置</string>
+	<key>設定を保存できませんでした: {0}</key>
+	<string>无法保存设置：{0}</string>
+	<key>設定を変更せず、対象機器の入力を確認しています。</key>
+	<string>在不更改设置的情况下确认目标设备的输入。</string>
+	<key>設定を書き出しました: {0}</key>
+	<string>已导出设置：{0}</string>
+	<key>設定を開く</key>
+	<string>打开设置</string>
+	<key>設定ファイルの保存に失敗しました: {0}</key>
+	<string>保存配置文件失败：{0}</string>
+	<key>設定ファイルの読み込みまたは検証に失敗したため、既存のファイルは変更せず初期設定で起動しました。理由: {0}</key>
+	<string>因读取或验证配置文件失败，未修改现有文件，已使用初始设置启动。原因：{0}</string>
+	<key>設定ファイルを再読み込みしました。</key>
+	<string>已重新加载配置文件。</string>
+	<key>設定ファイル（JSON）</key>
+	<string>配置文件（JSON）</string>
+	<key>設定メニュー</key>
+	<string>设置菜单</string>
+	<key>許可を要求</key>
+	<string>请求权限</string>
+	<key>許可ダイアログを表示</key>
+	<string>显示权限弹窗</string>
+	<key>許可済み</key>
+	<string>已允许</string>
+	<key>診断・入力確認</key>
+	<string>诊断与输入确认</string>
+	<key>診断用の読み取り確認を実行中です。変換は一時停止しています。</key>
+	<string>正在执行用于诊断的读取确认。转换已暂停。</string>
+	<key>説明を表示</key>
+	<string>显示说明</string>
+	<key>識別のみ（変換オフ）</key>
+	<string>仅识别（转换关闭）</string>
+	<key>貼り付け</key>
+	<string>粘贴</string>
+	<key>起動するアプリが見つかりません。</key>
+	<string>找不到要启动的应用。</string>
+	<key>起動するアプリの絶対パスを指定してください。</key>
+	<string>请指定要启动应用的绝对路径。</string>
+	<key>起動するアプリを選択</key>
+	<string>选择要启动的应用</string>
+	<key>起動時に前回の有効状態を復元</key>
+	<string>启动时恢复上次的启用状态</string>
+	<key>追加</key>
+	<string>添加</string>
+	<key>送信するボタン</key>
+	<string>要发送的按钮</string>
+	<key>送信要求 {0}件。OSの受信を確認中です。</key>
+	<string>发送请求 {0} 条。正在确认操作系统接收情况。</string>
+	<key>透過数</key>
+	<string>透传数</string>
+	<key>通常の動作</key>
+	<string>默认操作</string>
+	<key>通常動作に戻す</key>
+	<string>恢复默认操作</string>
+	<key>進む</key>
+	<string>前进</string>
+	<key>選択</key>
+	<string>选择</string>
+	<key>選択したアプリから Bundle ID を読み取れませんでした。</key>
+	<string>无法从所选应用读取 Bundle ID。</string>
+	<key>選択中</key>
+	<string>已选中</string>
+	<key>配置図は仮。押して識別番号を確認してください</key>
+	<string>布局图仅供参考（暂定）。请按下按钮以确认识别编号</string>
+	<key>閉じる</key>
+	<string>关闭</string>
+	<key>閉じるの操作をテスト</key>
+	<string>测试关闭操作</string>
+	<key>閉じる操作の受信を確認できませんでした（未受信）。</key>
+	<string>未能确认关闭操作的接收情况（未接收）。</string>
+	<key>閉じる操作を受信しました。</key>
+	<string>已接收到关闭操作。</string>
+	<key>電池残量の取得</key>
+	<string>获取电池电量</string>
+	<key>音量を上げる</key>
+	<string>调高音量</string>
+	<key>音量を下げる</key>
+	<string>调低音量</string>
+	<key>項目 {0}</key>
+	<string>项目 {0}</string>
+	<key>項目を追加</key>
+	<string>添加项目</string>
+	<key>項目数: {0}（{1}〜{2}項目）。メニュー項目内にジェスチャーや入れ子の放射メニューは設定できません。</key>
+	<string>项目数：{0}（{1}–{2} 项）。菜单项中无法设置手势或嵌套的放射菜单。</string>
+</dict>
+</plist>

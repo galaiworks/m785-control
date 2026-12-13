@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>0.25×（ゆっくり）</key>
+	<string>0.25×（ゆっくり）</string>
+	<key>1.00× に戻す</key>
+	<string>1.00× に戻す</string>
+	<key>4.00×（速い）</key>
+	<string>4.00×（速い）</string>
+	<key>JSON をインポート…</key>
+	<string>JSON をインポート…</string>
+	<key>JSON を書き出し…</key>
+	<string>JSON を書き出し…</string>
+	<key>M785 Control は起動時に権限を自動要求しません。変換や入力確認を使う場合にのみ、下のボタンからユーザーご自身で許可してください。</key>
+	<string>M785 Control は起動時に権限を自動要求しません。変換や入力確認を使う場合にのみ、下のボタンからユーザーご自身で許可してください。</string>
+	<key>M785DR と一致した入力</key>
+	<string>M785DR と一致した入力</string>
+	<key>M785DR のボタン入力を識別して診断・変換するために必要です。</key>
+	<string>M785DR のボタン入力を識別して診断・変換するために必要です。</string>
+	<key>M785DR 接続中</key>
+	<string>M785DR 接続中</string>
+	<key>M785DR 未接続</key>
+	<string>M785DR 未接続</string>
+	<key>M785DRが切断されました。</key>
+	<string>M785DRが切断されました。</string>
+	<key>M785DRの接続を待っています</key>
+	<string>M785DRの接続を待っています</string>
+	<key>M785DRを{0}台認識しました。</key>
+	<string>M785DRを{0}台認識しました。</string>
+	<key>Macへのログイン時にM785 Controlを起動します。macOSで承認が必要な場合は、ログイン項目の設定で許可してください。権限は自動承認されません。</key>
+	<string>Macへのログイン時にM785 Controlを起動します。macOSで承認が必要な場合は、ログイン項目の設定で許可してください。権限は自動承認されません。</string>
+	<key>Mission Controlや音量調整などmacOSのシステム機能を実行します。例：デスクトップ表示やミュート切替。</key>
+	<string>Mission Controlや音量調整などmacOSのシステム機能を実行します。例：デスクトップ表示やミュート切替。</string>
+	<key>UGREENマウスのOS側の感度を調整します。小さくすると遅くなり、1.00で元の感度に戻ります。移動距離の厳密な倍率ではありません。</key>
+	<string>UGREENマウスのOS側の感度を調整します。小さくすると遅くなり、1.00で元の感度に戻ります。移動距離の厳密な倍率ではありません。</string>
+	<key>macOS 側で受け取った移動量に掛けるソフトウェア倍率です。マウス本体のハードウェア DPI 設定とは異なります。</key>
+	<string>macOS 側で受け取った移動量に掛けるソフトウェア倍率です。マウス本体のハードウェア DPI 設定とは異なります。</string>
+	<key>macOS 権限の設定</key>
+	<string>macOS 権限の設定</string>
+	<key>{0} を開く</key>
+	<string>{0} を開く</string>
+	<key>{0} 項目</key>
+	<string>{0} 項目</string>
+	<key>{0}の{1}を入力キューへ送信要求しました。</key>
+	<string>{0}の{1}を入力キューへ送信要求しました。</string>
+	<key>{0}の{1}イベントを生成できませんでした。</key>
+	<string>{0}の{1}イベントを生成できませんでした。</string>
+	<key>{0}（ボタン {1}）</key>
+	<string>{0}（ボタン {1}）</string>
+	<key>「{0}」のプロファイルはすでに存在するため選択しました。</key>
+	<string>「{0}」のプロファイルはすでに存在するため選択しました。</string>
+	<key>「{0}」のプロファイルを追加しました。</key>
+	<string>「{0}」のプロファイルを追加しました。</string>
+	<key>「{0}」の内容で現在の設定を置き換えて保存します。</key>
+	<string>「{0}」の内容で現在の設定を置き換えて保存します。</string>
+	<key>あり</key>
+	<string>あり</string>
+	<key>いま押したボタン</key>
+	<string>いま押したボタン</string>
+	<key>いま押したボタンの確認</key>
+	<string>いま押したボタンの確認</string>
+	<key>いま押したボタン（対象機器の押下のみ記録）</key>
+	<string>いま押したボタン（対象機器の押下のみ記録）</string>
+	<key>ここでの表示はお使いの Mac で現在取得できている診断状態のみを示します。未接続時や権限未許可時は変換を実行せず、実機動作の確認を自動で完了扱いにしません。</key>
+	<string>ここでの表示はお使いの Mac で現在取得できている診断状態のみを示します。未接続時や権限未許可時は変換を実行せず、実機動作の確認を自動で完了扱いにしません。</string>
+	<key>ここは編集対象です。アプリ別の割り当ては、そのアプリを前面にしたときに適用されます。</key>
+	<string>ここは編集対象です。アプリ別の割り当ては、そのアプリを前面にしたときに適用されます。</string>
+	<key>このmacOSではアプリ一覧の起動方法を確認できません。</key>
+	<string>このmacOSではアプリ一覧の起動方法を確認できません。</string>
+	<key>このアクションメニューはボタンまたはジェスチャーに割り当て中のため削除できません。</key>
+	<string>このアクションメニューはボタンまたはジェスチャーに割り当て中のため削除できません。</string>
+	<key>このエンジンは操作テストに対応していません。</key>
+	<string>このエンジンは操作テストに対応していません。</string>
+	<key>このテストはマウス本体の入力を検証しません。</key>
+	<string>このテストはマウス本体の入力を検証しません。</string>
+	<key>このボタンの受信を確認できませんでした（未受信）。</key>
+	<string>このボタンの受信を確認できませんでした（未受信）。</string>
+	<key>このボタンを割り当て画面で開く</key>
+	<string>このボタンを割り当て画面で開く</string>
+	<key>このボタンを押しても何も実行しません。例：誤操作しやすいボタンを無効化する。</key>
+	<string>このボタンを押しても何も実行しません。例：誤操作しやすいボタンを無効化する。</string>
+	<key>このボタン入力を無効化します。</key>
+	<string>このボタン入力を無効化します。</string>
+	<key>この設定は対象アプリを前面にしたときに適用されます</key>
+	<string>この設定は対象アプリを前面にしたときに適用されます</string>
+	<key>この設定ファイルのバージョンには対応していません。</key>
+	<string>この設定ファイルのバージョンには対応していません。</string>
+	<key>すべてのアプリ</key>
+	<string>すべてのアプリ</string>
+	<key>すべてのプロファイルと割り当てを初期状態（変換無効）に戻して保存します。</key>
+	<string>すべてのプロファイルと割り当てを初期状態（変換無効）に戻して保存します。</string>
+	<key>すべての保存とインポートは検証を通過した場合のみ反映されます。ネットワーク送信やクラウド同期は行いません。</key>
+	<string>すべての保存とインポートは検証を通過した場合のみ反映されます。ネットワーク送信やクラウド同期は行いません。</string>
+	<key>そのまま通過した入力</key>
+	<string>そのまま通過した入力</string>
+	<key>なし</key>
+	<string>なし</string>
+	<key>まだ対象機器からのボタン押下は検出されていません。</key>
+	<string>まだ対象機器からのボタン押下は検出されていません。</string>
+	<key>アイコン</key>
+	<string>アイコン</string>
+	<key>アクションメニュー</key>
+	<string>アクションメニュー</string>
+	<key>アクションメニュー {0}</key>
+	<string>アクションメニュー {0}</string>
+	<key>アクションメニュー {0}（{1}項目）</key>
+	<string>アクションメニュー {0}（{1}項目）</string>
+	<key>アクションメニューがありません</key>
+	<string>アクションメニューがありません</string>
+	<key>アクションメニュー編集</key>
+	<string>アクションメニュー編集</string>
+	<key>アクションメニュー（放射メニュー）</key>
+	<string>アクションメニュー（放射メニュー）</string>
+	<key>アクション種類</key>
+	<string>アクション種類</string>
+	<key>アクション種類のヘルプ</key>
+	<string>アクション種類のヘルプ</string>
+	<key>アクション種類ガイド</key>
+	<string>アクション種類ガイド</string>
+	<key>アクセシビリティ</key>
+	<string>アクセシビリティ</string>
+	<key>アクセシビリティ / 入力監視</key>
+	<string>アクセシビリティ / 入力監視</string>
+	<key>アプリのウィンドウ一覧</key>
+	<string>アプリのウィンドウ一覧</string>
+	<key>アプリを選択</key>
+	<string>アプリを選択</string>
+	<key>アプリを選択…</key>
+	<string>アプリを選択…</string>
+	<key>アプリ一覧</key>
+	<string>アプリ一覧</string>
+	<key>アプリ内の表示言語を変更します。マウスの割り当ては変わりません。</key>
+	<string>アプリ内の表示言語を変更します。マウスの割り当ては変わりません。</string>
+	<key>アプリ別プロファイルを追加</key>
+	<string>アプリ別プロファイルを追加</string>
+	<key>アプリ起動</key>
+	<string>アプリ起動</string>
+	<key>イベントログはまだありません。「入力確認（変換オフ）」を押すと対象機器の診断イベントが表示されます。</key>
+	<string>イベントログはまだありません。「入力確認（変換オフ）」を押すと対象機器の診断イベントが表示されます。</string>
+	<key>イベント送信</key>
+	<string>イベント送信</string>
+	<key>インポート対象の JSON を読み込めませんでした: {0}</key>
+	<string>インポート対象の JSON を読み込めませんでした: {0}</string>
+	<key>ウィンドウが手動で閉じられました。</key>
+	<string>ウィンドウが手動で閉じられました。</string>
+	<key>ウィンドウを閉じてもメニューバーに常駐します。</key>
+	<string>ウィンドウを閉じてもメニューバーに常駐します。</string>
+	<key>ウィンドウ一覧</key>
+	<string>ウィンドウ一覧</string>
+	<key>ウィンドウ一覧の表示を確認してください。</key>
+	<string>ウィンドウ一覧の表示を確認してください。</string>
+	<key>エンジン状態</key>
+	<string>エンジン状態</string>
+	<key>カーソル位置に円形メニューを開き、項目クリックで操作を実行します。外側クリックやEscキーで取り消せます。</key>
+	<string>カーソル位置に円形メニューを開き、項目クリックで操作を実行します。外側クリックやEscキーで取り消せます。</string>
+	<key>キャンセル</key>
+	<string>キャンセル</string>
+	<key>キャンセル（Esc）</key>
+	<string>キャンセル（Esc）</string>
+	<key>キー{0}</key>
+	<string>キー{0}</string>
+	<key>キー解放に失敗しました（キーコード: {0}）。</key>
+	<string>キー解放に失敗しました（キーコード: {0}）。</string>
+	<key>クリック</key>
+	<string>クリック</string>
+	<key>グローバル設定（すべてのアプリ）は削除できません。</key>
+	<string>グローバル設定（すべてのアプリ）は削除できません。</string>
+	<key>コピー</key>
+	<string>コピー</string>
+	<key>サイドボタンの解放機器を確認できなかったため、操作設定を停止しました。</key>
+	<string>サイドボタンの解放機器を確認できなかったため、操作設定を停止しました。</string>
+	<key>システム操作</key>
+	<string>システム操作</string>
+	<key>システム設定で承認が必要です</key>
+	<string>システム設定で承認が必要です</string>
+	<key>システム設定を開く</key>
+	<string>システム設定を開く</string>
+	<key>ショートカット</key>
+	<string>ショートカット</string>
+	<key>ショートカットの設定が不正です。</key>
+	<string>ショートカットの設定が不正です。</string>
+	<key>ショートカットを記録</key>
+	<string>ショートカットを記録</string>
+	<key>ジェスチャーの距離は5〜500です。</key>
+	<string>ジェスチャーの距離は5〜500です。</string>
+	<key>ジェスチャーはボタンに直接設定してください。</key>
+	<string>ジェスチャーはボタンに直接設定してください。</string>
+	<key>スクロール・ポインター</key>
+	<string>スクロール・ポインター</string>
+	<key>スクロール・ポインター（{0}）</key>
+	<string>スクロール・ポインター（{0}）</string>
+	<key>スクロール倍率</key>
+	<string>スクロール倍率</string>
+	<key>スクロール設定</key>
+	<string>スクロール設定</string>
+	<key>スリープ前に有効だった割り当ては復帰後に再開します。</key>
+	<string>スリープ前に有効だった割り当ては復帰後に再開します。</string>
+	<key>ソフト倍率</key>
+	<string>ソフト倍率</string>
+	<key>デスクトップを表示</key>
+	<string>デスクトップを表示</string>
+	<key>ハードウェア DPI 切替</key>
+	<string>ハードウェア DPI 切替</string>
+	<key>ファームウェア更新</key>
+	<string>ファームウェア更新</string>
+	<key>プロファイルが重複しています。</key>
+	<string>プロファイルが重複しています。</string>
+	<key>プロファイルは最大 {0} 件まで作成できます。</key>
+	<string>プロファイルは最大 {0} 件まで作成できます。</string>
+	<key>プロファイルを作成するアプリケーション（.app）を選択してください。</key>
+	<string>プロファイルを作成するアプリケーション（.app）を選択してください。</string>
+	<key>プロファイル名</key>
+	<string>プロファイル名</string>
+	<key>プロファイル名または速度の設定が不正です。</key>
+	<string>プロファイル名または速度の設定が不正です。</string>
+	<key>プロファイル名を入力してください。</key>
+	<string>プロファイル名を入力してください。</string>
+	<key>プロファイル名を変更</key>
+	<string>プロファイル名を変更</string>
+	<key>プロファイル（{0}/{1}）</key>
+	<string>プロファイル（{0}/{1}）</string>
+	<key>ページBへ</key>
+	<string>ページBへ</string>
+	<key>ホイールの操作をテスト</key>
+	<string>ホイールの操作をテスト</string>
+	<key>ボタン {0}</key>
+	<string>ボタン {0}</string>
+	<key>ボタン{0}: 前面={1} / 設定={2} / 操作={3} / 反復={4}</key>
+	<string>ボタン{0}: 前面={1} / 設定={2} / 操作={3} / 反復={4}</string>
+	<key>ボタン{0}の押下を検出しました。</key>
+	<string>ボタン{0}の押下を検出しました。</string>
+	<key>ボタン{0}の操作をテスト</key>
+	<string>ボタン{0}の操作をテスト</string>
+	<key>ボタンを押しながらマウスを上下左右に動かして別々の操作を呼び出します。例：上でMission Control、左右でスペース切替。</key>
+	<string>ボタンを押しながらマウスを上下左右に動かして別々の操作を呼び出します。例：上でMission Control、左右でスペース切替。</string>
+	<key>ボタン一覧（1〜8）</key>
+	<string>ボタン一覧（1〜8）</string>
+	<key>ボタン割り当て</key>
+	<string>ボタン割り当て</string>
+	<key>ボタン割り当てとスクロール変換が有効です（VID 0x32C2 / PID 0x0012）</key>
+	<string>ボタン割り当てとスクロール変換が有効です（VID 0x32C2 / PID 0x0012）</string>
+	<key>ボタン割り当てのキー送信・システム操作の実行に必要です。</key>
+	<string>ボタン割り当てのキー送信・システム操作の実行に必要です。</string>
+	<key>ボタン本来の標準動作をそのまま通します。例：進む・戻るや中クリックを既定のまま使う。</key>
+	<string>ボタン本来の標準動作をそのまま通します。例：進む・戻るや中クリックを既定のまま使う。</string>
+	<key>ボタン番号を調べる入力確認を停止します。</key>
+	<string>ボタン番号を調べる入力確認を停止します。</string>
+	<key>ボタン識別番号: {0}（プロファイル: {1}）</key>
+	<string>ボタン識別番号: {0}（プロファイル: {1}）</string>
+	<key>ボタン選択ガイド</key>
+	<string>ボタン選択ガイド</string>
+	<key>ポインター補正を停止しました。設定を変更して再試行してください。</key>
+	<string>ポインター補正を停止しました。設定を変更して再試行してください。</string>
+	<key>ポインター速度</key>
+	<string>ポインター速度</string>
+	<key>ポインター速度を元に戻しました。</key>
+	<string>ポインター速度を元に戻しました。</string>
+	<key>ポインター速度を適用しました。</key>
+	<string>ポインター速度を適用しました。</string>
+	<key>ポインター速度を適用できませんでした。設定または競合を確認してください。</key>
+	<string>ポインター速度を適用できませんでした。設定または競合を確認してください。</string>
+	<key>ポインター速度（ソフト倍率）</key>
+	<string>ポインター速度（ソフト倍率）</string>
+	<key>マウスの割り当てを有効にしたまま確認できます。</key>
+	<string>マウスの割り当てを有効にしたまま確認できます。</string>
+	<key>マウスボタン</key>
+	<string>マウスボタン</string>
+	<key>マウスボタン {0}</key>
+	<string>マウスボタン {0}</string>
+	<key>マウスボタンは1〜8を指定してください。</key>
+	<string>マウスボタンは1〜8を指定してください。</string>
+	<key>マウス本来の標準動作をそのまま実行します。</key>
+	<string>マウス本来の標準動作をそのまま実行します。</string>
+	<key>メニューの参照または入れ子が不正です。</key>
+	<string>メニューの参照または入れ子が不正です。</string>
+	<key>メニューの名前は1〜24文字です。</key>
+	<string>メニューの名前は1〜24文字です。</string>
+	<key>メニューは重複のない2〜8項目です。</key>
+	<string>メニューは重複のない2〜8項目です。</string>
+	<key>メニューを削除</key>
+	<string>メニューを削除</string>
+	<key>メニュー一覧</key>
+	<string>メニュー一覧</string>
+	<key>メニュー数または識別子が不正です。</key>
+	<string>メニュー数または識別子が不正です。</string>
+	<key>ログイン時に起動</key>
+	<string>ログイン時に起動</string>
+	<key>ログイン時の起動設定を変更できませんでした: {0}</key>
+	<string>ログイン時の起動設定を変更できませんでした: {0}</string>
+	<key>ログイン項目の状態</key>
+	<string>ログイン項目の状態</string>
+	<key>ログイン項目の設定を開く</key>
+	<string>ログイン項目の設定を開く</string>
+	<key>・</key>
+	<string>・</string>
+	<key>・本アプリは完全ローカルで動作し、外部サーバーへの通信やクラウドアカウント連携を行いません。</key>
+	<string>・本アプリは完全ローカルで動作し、外部サーバーへの通信やクラウドアカウント連携を行いません。</string>
+	<key>・複数 PC 間の自動切替（Flow 相当）や機械式ホイールのハードウェア制御は、この Mac 単体での同等動作を保証しません。</key>
+	<string>・複数 PC 間の自動切替（Flow 相当）や機械式ホイールのハードウェア制御は、この Mac 単体での同等動作を保証しません。</string>
+	<key>一時停止中</key>
+	<string>一時停止中</string>
+	<key>上</key>
+	<string>上</string>
+	<key>上書きしてインポート</key>
+	<string>上書きしてインポート</string>
+	<key>下</key>
+	<string>下</string>
+	<key>不足: {0}</key>
+	<string>不足: {0}</string>
+	<key>中央クリック（仮）</key>
+	<string>中央クリック（仮）</string>
+	<key>今すぐ更新</key>
+	<string>今すぐ更新</string>
+	<key>何もしない</key>
+	<string>何もしない</string>
+	<key>保存先パス</key>
+	<string>保存先パス</string>
+	<key>保持中アクション</key>
+	<string>保持中アクション</string>
+	<key>入力を確認しています</key>
+	<string>入力を確認しています</string>
+	<key>入力監視</key>
+	<string>入力監視</string>
+	<key>入力監視が繰り返し停止したため、一時停止しました。</key>
+	<string>入力監視が繰り返し停止したため、一時停止しました。</string>
+	<key>入力監視を再開しました。</key>
+	<string>入力監視を再開しました。</string>
+	<key>入力監視を開始できません。権限を確認してください。</key>
+	<string>入力監視を開始できません。権限を確認してください。</string>
+	<key>入力確認のヘルプ</key>
+	<string>入力確認のヘルプ</string>
+	<key>入力確認はボタンの番号を調べるための機能で、割り当てを実行しません。割り当てを試すには右上の「変換」を有効にしてください。</key>
+	<string>入力確認はボタンの番号を調べるための機能で、割り当てを実行しません。割り当てを試すには右上の「変換」を有効にしてください。</string>
+	<key>入力確認は番号の識別だけです。割り当てを試すには右上の「変換」を有効にしてください。</key>
+	<string>入力確認は番号の識別だけです。割り当てを試すには右上の「変換」を有効にしてください。</string>
+	<key>入力確認を停止</key>
+	<string>入力確認を停止</string>
+	<key>入力確認中（変換オフ）</key>
+	<string>入力確認中（変換オフ）</string>
+	<key>入力確認（変換オフ）</key>
+	<string>入力確認（変換オフ）</string>
+	<key>共通設定1件を含め、プロファイルは32件まで設定できます。</key>
+	<string>共通設定1件を含め、プロファイルは32件まで設定できます。</string>
+	<key>共通設定を使う</key>
+	<string>共通設定を使う</string>
+	<key>再生 / 一時停止</key>
+	<string>再生 / 一時停止</string>
+	<key>再読み込み</key>
+	<string>再読み込み</string>
+	<key>初期設定に戻しますか？</key>
+	<string>初期設定に戻しますか？</string>
+	<key>初期設定に戻す</key>
+	<string>初期設定に戻す</string>
+	<key>初期設定へ戻しました（変換は無効です）。</key>
+	<string>初期設定へ戻しました（変換は無効です）。</string>
+	<key>判定距離（しきい値）</key>
+	<string>判定距離（しきい値）</string>
+	<key>別のマウスボタン入力として動作させます。例：サイドボタンに中クリックや右クリックを割り当てる。</key>
+	<string>別のマウスボタン入力として動作させます。例：サイドボタンに中クリックや右クリックを割り当てる。</string>
+	<key>利用可能なアクションメニューがありません。</key>
+	<string>利用可能なアクションメニューがありません。</string>
+	<key>削除</key>
+	<string>削除</string>
+	<key>前回有効だった割り当てだけを起動時に再開します。明示的に停止した場合、入力確認中、権限がない場合、設定が壊れている場合は自動で有効にしません。</key>
+	<string>前回有効だった割り当てだけを起動時に再開します。明示的に停止した場合、入力確認中、権限がない場合、設定が壊れている場合は自動で有効にしません。</string>
+	<key>割り当てが有効です。ボタンを押すと設定した操作を実行します。</key>
+	<string>割り当てが有効です。ボタンを押すと設定した操作を実行します。</string>
+	<key>割り当て動作中</key>
+	<string>割り当て動作中</string>
+	<key>右</key>
+	<string>右</string>
+	<key>右の操作スペース</key>
+	<string>右の操作スペース</string>
+	<key>右クリック（仮）</key>
+	<string>右クリック（仮）</string>
+	<key>合成イベント: phase={0} code={1} chars={2} flags={3}</key>
+	<string>合成イベント: phase={0} code={1} chars={2} flags={3}</string>
+	<key>合成キーとボタンを解放し、すべての入力を通常動作へ戻しました。</key>
+	<string>合成キーとボタンを解放し、すべての入力を通常動作へ戻しました。</string>
+	<key>合成キーを解放できなかったため、操作設定を停止しました。</key>
+	<string>合成キーを解放できなかったため、操作設定を停止しました。</string>
+	<key>名前を反映</key>
+	<string>名前を反映</string>
+	<key>名前を変更</key>
+	<string>名前を変更</string>
+	<key>変換: オフ</key>
+	<string>変換: オフ</string>
+	<key>変換: 一時停止</key>
+	<string>変換: 一時停止</string>
+	<key>変換: 有効</key>
+	<string>変換: 有効</string>
+	<key>変換を一時停止</key>
+	<string>変換を一時停止</string>
+	<key>変換を停止</key>
+	<string>変換を停止</string>
+	<key>変換を有効にする</key>
+	<string>変換を有効にする</string>
+	<key>変換有効</key>
+	<string>変換有効</string>
+	<key>変更</key>
+	<string>変更</string>
+	<key>実行</key>
+	<string>実行</string>
+	<key>実行中の複数操作は一時停止や中断操作でキャンセルできます。待ち時間は {0}〜{1} ms で指定します。</key>
+	<string>実行中の複数操作は一時停止や中断操作でキャンセルできます。待ち時間は {0}〜{1} ms で指定します。</string>
+	<key>対象: {0}</key>
+	<string>対象: {0}</string>
+	<key>対象一致数</key>
+	<string>対象一致数</string>
+	<key>対象機器だけの操作設定を開始しました。</key>
+	<string>対象機器だけの操作設定を開始しました。</string>
+	<key>左</key>
+	<string>左</string>
+	<key>左の操作スペース</key>
+	<string>左の操作スペース</string>
+	<key>左クリック（仮）</key>
+	<string>左クリック（仮）</string>
+	<key>待ち時間は0〜2000ミリ秒です。</key>
+	<string>待ち時間は0〜2000ミリ秒です。</string>
+	<key>待機: {0} ms</key>
+	<string>待機: {0} ms</string>
+	<key>感度係数</key>
+	<string>感度係数</string>
+	<key>戻る</key>
+	<string>戻る</string>
+	<key>戻るの操作をテスト</key>
+	<string>戻るの操作をテスト</string>
+	<key>戻る操作の受信を確認できませんでした（未受信）。</key>
+	<string>戻る操作の受信を確認できませんでした（未受信）。</string>
+	<key>戻る操作を受信しました。</key>
+	<string>戻る操作を受信しました。</string>
+	<key>手順 {0}</key>
+	<string>手順 {0}</string>
+	<key>手順を追加</key>
+	<string>手順を追加</string>
+	<key>手順一覧（{0}/{1}）</key>
+	<string>手順一覧（{0}/{1}）</string>
+	<key>押しながら動かす</key>
+	<string>押しながら動かす</string>
+	<key>押しながら動かす（ジェスチャー）</key>
+	<string>押しながら動かす（ジェスチャー）</string>
+	<key>押下</key>
+	<string>押下</string>
+	<key>押下・待機中の処理数</key>
+	<string>押下・待機中の処理数</string>
+	<key>指定したアプリを起動または最前面に切り替えます。例：ブラウザやメモアプリを一押しで開く。</key>
+	<string>指定したアプリを起動または最前面に切り替えます。例：ブラウザやメモアプリを一押しで開く。</string>
+	<key>指定した修飾キーとキーの組み合わせを送信します。例：⌘+Cでコピー、⌘+Shift+4で画面撮影。</key>
+	<string>指定した修飾キーとキーの組み合わせを送信します。例：⌘+Cでコピー、⌘+Shift+4で画面撮影。</string>
+	<key>接続中</key>
+	<string>接続中</string>
+	<key>接続状態</key>
+	<string>接続状態</string>
+	<key>操作の入れ子は4階層までです。</key>
+	<string>操作の入れ子は4階層までです。</string>
+	<key>操作の動作テスト</key>
+	<string>操作の動作テスト</string>
+	<key>操作の動作テストを開く</key>
+	<string>操作の動作テストを開く</string>
+	<key>操作テストの前提条件を満たしていません。</key>
+	<string>操作テストの前提条件を満たしていません。</string>
+	<key>操作テストの送信要求: {0}件、生成失敗: {1}件</key>
+	<string>操作テストの送信要求: {0}件、生成失敗: {1}件</string>
+	<key>操作テスト用のイベントを生成できません。</key>
+	<string>操作テスト用のイベントを生成できません。</string>
+	<key>新しいメニューを作成</key>
+	<string>新しいメニューを作成</string>
+	<key>方向: {0}</key>
+	<string>方向: {0}</string>
+	<key>既存設定ファイルを保護しています</key>
+	<string>既存設定ファイルを保護しています</string>
+	<key>既定（削除不可）</key>
+	<string>既定（削除不可）</string>
+	<key>日本語</key>
+	<string>日本語</string>
+	<key>書き出しに失敗しました: {0}</key>
+	<string>書き出しに失敗しました: {0}</string>
+	<key>最近の診断イベント（{0} 件）</key>
+	<string>最近の診断イベント（{0} 件）</string>
+	<key>未接続</key>
+	<string>未接続</string>
+	<key>未登録</key>
+	<string>未登録</string>
+	<key>未確認のため操作非対応</key>
+	<string>未確認のため操作非対応</string>
+	<key>未確認のハードウェア機能と対応範囲</key>
+	<string>未確認のハードウェア機能と対応範囲</string>
+	<key>未許可</key>
+	<string>未許可</string>
+	<key>検証ページ {0}</key>
+	<string>検証ページ {0}</string>
+	<key>標準メニューを作成</key>
+	<string>標準メニューを作成</string>
+	<key>標準名（仮）: 1〜3 / 番号: 4〜8</key>
+	<string>標準名（仮）: 1〜3 / 番号: 4〜8</string>
+	<key>権限の設定が必要です</key>
+	<string>権限の設定が必要です</string>
+	<key>権限・設定管理</key>
+	<string>権限・設定管理</string>
+	<key>権限・設定管理・対応範囲</key>
+	<string>権限・設定管理・対応範囲</string>
+	<key>権限状態</key>
+	<string>権限状態</string>
+	<key>横スクロールの方向を反転する</key>
+	<string>横スクロールの方向を反転する</string>
+	<key>機器: {0}</key>
+	<string>機器: {0}</string>
+	<key>消音</key>
+	<string>消音</string>
+	<key>滑らかスクロールを有効にする</key>
+	<string>滑らかスクロールを有効にする</string>
+	<key>照合</key>
+	<string>照合</string>
+	<key>物理ボタンを押さずに、設定した操作のOS受信を確認します。</key>
+	<string>物理ボタンを押さずに、設定した操作のOS受信を確認します。</string>
+	<key>物理配置の推測は行わず、対象機器の押下検出時に番号を強調表示します。</key>
+	<string>物理配置の推測は行わず、対象機器の押下検出時に番号を強調表示します。</string>
+	<key>状態: {0}（変換を有効にするまで全ボタンは通常動作です）</key>
+	<string>状態: {0}（変換を有効にするまで全ボタンは通常動作です）</string>
+	<key>現在の変換（割り当ての実行）を停止します。</key>
+	<string>現在の変換（割り当ての実行）を停止します。</string>
+	<key>現在の設定で上書き保存</key>
+	<string>現在の設定で上書き保存</string>
+	<key>現在の設定に検証エラーがあるため書き出せません: {0}</key>
+	<string>現在の設定に検証エラーがあるため書き出せません: {0}</string>
+	<key>現在の設定を保存しました。</key>
+	<string>現在の設定を保存しました。</string>
+	<key>画面を撮影</key>
+	<string>画面を撮影</string>
+	<key>登録先を確認できません。オンにすると登録を試みます。</key>
+	<string>登録先を確認できません。オンにすると登録を試みます。</string>
+	<key>登録済み</key>
+	<string>登録済み</string>
+	<key>確認不可</key>
+	<string>確認不可</string>
+	<key>简体中文</key>
+	<string>简体中文</string>
+	<key>範囲を選んでスクリーンショット</key>
+	<string>範囲を選んでスクリーンショット</string>
+	<key>約0.5秒ごとに状態を更新します。入力確認は識別のみ（変換オフ）、割り当てのテストは右上の「変換」を有効にして行います。</key>
+	<string>約0.5秒ごとに状態を更新します。入力確認は識別のみ（変換オフ）、割り当てのテストは右上の「変換」を有効にして行います。</string>
+	<key>終了</key>
+	<string>終了</string>
+	<key>編集中プロファイル: {0}</key>
+	<string>編集中プロファイル: {0}</string>
+	<key>編集中プロファイルのヘルプ</key>
+	<string>編集中プロファイルのヘルプ</string>
+	<key>縦スクロールの方向を反転する</key>
+	<string>縦スクロールの方向を反転する</string>
+	<key>自動起動・常駐</key>
+	<string>自動起動・常駐</string>
+	<key>自己確認に未対応のアクションです: {0}</key>
+	<string>自己確認に未対応のアクションです: {0}</string>
+	<key>自己確認の送信要求が失敗しました（送信 {0}件 / 失敗 {1}件）。</key>
+	<string>自己確認の送信要求が失敗しました（送信 {0}件 / 失敗 {1}件）。</string>
+	<key>自己確認はキャンセルされました。</key>
+	<string>自己確認はキャンセルされました。</string>
+	<key>自己確認は拒否されました: {0}</key>
+	<string>自己確認は拒否されました: {0}</string>
+	<key>自己確認ウィンドウで戻る操作の受信を確認しました。</key>
+	<string>自己確認ウィンドウで戻る操作の受信を確認しました。</string>
+	<key>自己確認ウィンドウで閉じる操作の受信を確認しました。</key>
+	<string>自己確認ウィンドウで閉じる操作の受信を確認しました。</string>
+	<key>自己確認ウィンドウの閉鎖を確認しました。</key>
+	<string>自己確認ウィンドウの閉鎖を確認しました。</string>
+	<key>表示するメニュー</key>
+	<string>表示するメニュー</string>
+	<key>表示名</key>
+	<string>表示名</string>
+	<key>表示言語</key>
+	<string>表示言語</string>
+	<key>複数のキー入力や待機を最大16操作まで順番に自動実行します。例：全選択→コピー→別タブへ移動を連続実行する。</key>
+	<string>複数のキー入力や待機を最大16操作まで順番に自動実行します。例：全選択→コピー→別タブへ移動を連続実行する。</string>
+	<key>複数の操作（{0}手順）</key>
+	<string>複数の操作（{0}手順）</string>
+	<key>複数の操作（シーケンス）</key>
+	<string>複数の操作（シーケンス）</string>
+	<key>複数操作は1〜16手順です。</key>
+	<string>複数操作は1〜16手順です。</string>
+	<key>複数操作は展開後16操作・合計待ち時間32秒までです。</key>
+	<string>複数操作は展開後16操作・合計待ち時間32秒までです。</string>
+	<key>要確認</key>
+	<string>要確認</string>
+	<key>解放</key>
+	<string>解放</string>
+	<key>解放入力の機器を確認できなかったため、操作設定を停止しました。</key>
+	<string>解放入力の機器を確認できなかったため、操作設定を停止しました。</string>
+	<key>記録をキャンセル</key>
+	<string>記録をキャンセル</string>
+	<key>記録ボタンを押した間だけこの画面でキーコードと修飾キーを取得します。</key>
+	<string>記録ボタンを押した間だけこの画面でキーコードと修飾キーを取得します。</string>
+	<key>設定 JSON を読み込む</key>
+	<string>設定 JSON を読み込む</string>
+	<key>設定したいキーの組み合わせを押してください（Esc でキャンセル）。</key>
+	<string>設定したいキーの組み合わせを押してください（Esc でキャンセル）。</string>
+	<key>設定の反映に失敗しました: {0}</key>
+	<string>設定の反映に失敗しました: {0}</string>
+	<key>設定の検証に失敗しました: {0}</key>
+	<string>設定の検証に失敗しました: {0}</string>
+	<key>設定を JSON として書き出す</key>
+	<string>設定を JSON として書き出す</string>
+	<key>設定をインポートして保存しました。</key>
+	<string>設定をインポートして保存しました。</string>
+	<key>設定をインポートしますか？</key>
+	<string>設定をインポートしますか？</string>
+	<key>設定を保存</key>
+	<string>設定を保存</string>
+	<key>設定を保存できませんでした: {0}</key>
+	<string>設定を保存できませんでした: {0}</string>
+	<key>設定を変更せず、対象機器の入力を確認しています。</key>
+	<string>設定を変更せず、対象機器の入力を確認しています。</string>
+	<key>設定を書き出しました: {0}</key>
+	<string>設定を書き出しました: {0}</string>
+	<key>設定を開く</key>
+	<string>設定を開く</string>
+	<key>設定ファイルの保存に失敗しました: {0}</key>
+	<string>設定ファイルの保存に失敗しました: {0}</string>
+	<key>設定ファイルの読み込みまたは検証に失敗したため、既存のファイルは変更せず初期設定で起動しました。理由: {0}</key>
+	<string>設定ファイルの読み込みまたは検証に失敗したため、既存のファイルは変更せず初期設定で起動しました。理由: {0}</string>
+	<key>設定ファイルを再読み込みしました。</key>
+	<string>設定ファイルを再読み込みしました。</string>
+	<key>設定ファイル（JSON）</key>
+	<string>設定ファイル（JSON）</string>
+	<key>設定メニュー</key>
+	<string>設定メニュー</string>
+	<key>許可を要求</key>
+	<string>許可を要求</string>
+	<key>許可ダイアログを表示</key>
+	<string>許可ダイアログを表示</string>
+	<key>許可済み</key>
+	<string>許可済み</string>
+	<key>診断・入力確認</key>
+	<string>診断・入力確認</string>
+	<key>診断用の読み取り確認を実行中です。変換は一時停止しています。</key>
+	<string>診断用の読み取り確認を実行中です。変換は一時停止しています。</string>
+	<key>説明を表示</key>
+	<string>説明を表示</string>
+	<key>識別のみ（変換オフ）</key>
+	<string>識別のみ（変換オフ）</string>
+	<key>貼り付け</key>
+	<string>貼り付け</string>
+	<key>起動するアプリが見つかりません。</key>
+	<string>起動するアプリが見つかりません。</string>
+	<key>起動するアプリの絶対パスを指定してください。</key>
+	<string>起動するアプリの絶対パスを指定してください。</string>
+	<key>起動するアプリを選択</key>
+	<string>起動するアプリを選択</string>
+	<key>起動時に前回の有効状態を復元</key>
+	<string>起動時に前回の有効状態を復元</string>
+	<key>追加</key>
+	<string>追加</string>
+	<key>送信するボタン</key>
+	<string>送信するボタン</string>
+	<key>送信要求 {0}件。OSの受信を確認中です。</key>
+	<string>送信要求 {0}件。OSの受信を確認中です。</string>
+	<key>透過数</key>
+	<string>透過数</string>
+	<key>通常の動作</key>
+	<string>通常の動作</string>
+	<key>通常動作に戻す</key>
+	<string>通常動作に戻す</string>
+	<key>進む</key>
+	<string>進む</string>
+	<key>選択</key>
+	<string>選択</string>
+	<key>選択したアプリから Bundle ID を読み取れませんでした。</key>
+	<string>選択したアプリから Bundle ID を読み取れませんでした。</string>
+	<key>選択中</key>
+	<string>選択中</string>
+	<key>配置図は仮。押して識別番号を確認してください</key>
+	<string>配置図は仮。押して識別番号を確認してください</string>
+	<key>閉じる</key>
+	<string>閉じる</string>
+	<key>閉じるの操作をテスト</key>
+	<string>閉じるの操作をテスト</string>
+	<key>閉じる操作の受信を確認できませんでした（未受信）。</key>
+	<string>閉じる操作の受信を確認できませんでした（未受信）。</string>
+	<key>閉じる操作を受信しました。</key>
+	<string>閉じる操作を受信しました。</string>
+	<key>電池残量の取得</key>
+	<string>電池残量の取得</string>
+	<key>音量を上げる</key>
+	<string>音量を上げる</string>
+	<key>音量を下げる</key>
+	<string>音量を下げる</string>
+	<key>項目 {0}</key>
+	<string>項目 {0}</string>
+	<key>項目を追加</key>
+	<string>項目を追加</string>
+	<key>項目数: {0}（{1}〜{2}項目）。メニュー項目内にジェスチャーや入れ子の放射メニューは設定できません。</key>
+	<string>項目数: {0}（{1}〜{2}項目）。メニュー項目内にジェスチャーや入れ子の放射メニューは設定できません。</string>
+</dict>
+</plist>

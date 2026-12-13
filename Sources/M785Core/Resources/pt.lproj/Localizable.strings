@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>0.25×（ゆっくり）</key>
+	<string>0.25× (lento)</string>
+	<key>1.00× に戻す</key>
+	<string>Restaurar para 1.00×</string>
+	<key>4.00×（速い）</key>
+	<string>4.00× (rápido)</string>
+	<key>JSON をインポート…</key>
+	<string>Importar JSON…</string>
+	<key>JSON を書き出し…</key>
+	<string>Exportar JSON…</string>
+	<key>M785 Control は起動時に権限を自動要求しません。変換や入力確認を使う場合にのみ、下のボタンからユーザーご自身で許可してください。</key>
+	<string>O M785 Control não solicita permissões automaticamente ao iniciar. Conceda a permissão manualmente pelo botão abaixo apenas quando for usar o remapeamento ou a verificação de entrada.</string>
+	<key>M785DR と一致した入力</key>
+	<string>Entradas correspondentes ao M785DR</string>
+	<key>M785DR のボタン入力を識別して診断・変換するために必要です。</key>
+	<string>Necessário para identificar as entradas dos botões do M785DR para diagnóstico e remapeamento.</string>
+	<key>M785DR 接続中</key>
+	<string>M785DR conectado</string>
+	<key>M785DR 未接続</key>
+	<string>M785DR desconectado</string>
+	<key>M785DRが切断されました。</key>
+	<string>O M785DR foi desconectado.</string>
+	<key>M785DRの接続を待っています</key>
+	<string>Aguardando conexão do M785DR</string>
+	<key>M785DRを{0}台認識しました。</key>
+	<string>{0} dispositivo(s) M785DR reconhecido(s).</string>
+	<key>Macへのログイン時にM785 Controlを起動します。macOSで承認が必要な場合は、ログイン項目の設定で許可してください。権限は自動承認されません。</key>
+	<string>Inicia o M785 Control ao fazer login no Mac. Se o macOS exigir aprovação, permita nas configurações de itens de início. As permissões não são aprovadas automaticamente.</string>
+	<key>Mission Controlや音量調整などmacOSのシステム機能を実行します。例：デスクトップ表示やミュート切替。</key>
+	<string>Executa funções do sistema macOS, como Mission Control e ajuste de volume. Ex.: mostrar a área de trabalho ou alternar o mudo.</string>
+	<key>UGREENマウスのOS側の感度を調整します。小さくすると遅くなり、1.00で元の感度に戻ります。移動距離の厳密な倍率ではありません。</key>
+	<string>Ajusta a sensibilidade do mouse UGREEN no lado do SO. Valores menores deixam o movimento mais lento e 1.00 restaura a sensibilidade original. Não é um multiplicador exato da distância de movimento.</string>
+	<key>macOS 側で受け取った移動量に掛けるソフトウェア倍率です。マウス本体のハードウェア DPI 設定とは異なります。</key>
+	<string>Multiplicador por software aplicado ao movimento recebido pelo macOS. Difere da configuração de DPI por hardware do mouse.</string>
+	<key>macOS 権限の設定</key>
+	<string>Configurações de permissões do macOS</string>
+	<key>{0} を開く</key>
+	<string>Abrir {0}</string>
+	<key>{0} 項目</key>
+	<string>{0} itens</string>
+	<key>{0}の{1}を入力キューへ送信要求しました。</key>
+	<string>Solicitado envio de {1} de {0} para a fila de entrada.</string>
+	<key>{0}の{1}イベントを生成できませんでした。</key>
+	<string>Não foi possível gerar o evento {1} de {0}.</string>
+	<key>{0}（ボタン {1}）</key>
+	<string>{0} (Botão {1})</string>
+	<key>「{0}」のプロファイルはすでに存在するため選択しました。</key>
+	<string>O perfil "{0}" já existe e foi selecionado.</string>
+	<key>「{0}」のプロファイルを追加しました。</key>
+	<string>Perfil "{0}" adicionado.</string>
+	<key>「{0}」の内容で現在の設定を置き換えて保存します。</key>
+	<string>As configurações atuais serão substituídas pelo conteúdo de "{0}" e salvas.</string>
+	<key>あり</key>
+	<string>Sim</string>
+	<key>いま押したボタン</key>
+	<string>Botão pressionado agora</string>
+	<key>いま押したボタンの確認</key>
+	<string>Verificar botão pressionado agora</string>
+	<key>いま押したボタン（対象機器の押下のみ記録）</key>
+	<string>Botão pressionado agora (registra apenas pressionamentos do dispositivo alvo)</string>
+	<key>ここでの表示はお使いの Mac で現在取得できている診断状態のみを示します。未接続時や権限未許可時は変換を実行せず、実機動作の確認を自動で完了扱いにしません。</key>
+	<string>As informações exibidas aqui mostram apenas o estado de diagnóstico obtido atualmente neste Mac. Quando o dispositivo não estiver conectado ou as permissões não forem concedidas, o remapeamento não será executado e a verificação em hardware real não será marcada automaticamente como concluída.</string>
+	<key>ここは編集対象です。アプリ別の割り当ては、そのアプリを前面にしたときに適用されます。</key>
+	<string>Este é o alvo de edição. As atribuições por aplicativo são aplicadas quando o aplicativo está em primeiro plano.</string>
+	<key>このmacOSではアプリ一覧の起動方法を確認できません。</key>
+	<string>Não é possível verificar como abrir a lista de aplicativos nesta versão do macOS.</string>
+	<key>このアクションメニューはボタンまたはジェスチャーに割り当て中のため削除できません。</key>
+	<string>Este menu de ações não pode ser excluído porque está atribuído a um botão ou gesto.</string>
+	<key>このエンジンは操作テストに対応していません。</key>
+	<string>Este mecanismo não é compatível com testes de ações.</string>
+	<key>このテストはマウス本体の入力を検証しません。</key>
+	<string>Este teste não verifica a entrada física do mouse.</string>
+	<key>このボタンの受信を確認できませんでした（未受信）。</key>
+	<string>Não foi possível confirmar o recebimento deste botão (não recebido).</string>
+	<key>このボタンを割り当て画面で開く</key>
+	<string>Abrir este botão na tela de atribuições</string>
+	<key>このボタンを押しても何も実行しません。例：誤操作しやすいボタンを無効化する。</key>
+	<string>Não executa nada ao pressionar este botão. Ex.: desativar um botão fácil de acionar por engano.</string>
+	<key>このボタン入力を無効化します。</key>
+	<string>Desativa a entrada deste botão.</string>
+	<key>この設定は対象アプリを前面にしたときに適用されます</key>
+	<string>Estas configurações são aplicadas quando o aplicativo alvo está em primeiro plano</string>
+	<key>この設定ファイルのバージョンには対応していません。</key>
+	<string>A versão deste arquivo de configurações não é suportada.</string>
+	<key>すべてのアプリ</key>
+	<string>Todos os aplicativos</string>
+	<key>すべてのプロファイルと割り当てを初期状態（変換無効）に戻して保存します。</key>
+	<string>Restaura todos os perfis e atribuições para o estado inicial (remapeamento desativado) e salva.</string>
+	<key>すべての保存とインポートは検証を通過した場合のみ反映されます。ネットワーク送信やクラウド同期は行いません。</key>
+	<string>Todo salvamento e importação só é aplicado após passar pela validação. Nenhum dado é enviado pela rede nem sincronizado na nuvem.</string>
+	<key>そのまま通過した入力</key>
+	<string>Entradas repassadas sem alteração</string>
+	<key>なし</key>
+	<string>Nenhum</string>
+	<key>まだ対象機器からのボタン押下は検出されていません。</key>
+	<string>Nenhum pressionamento de botão do dispositivo alvo foi detectado ainda.</string>
+	<key>アイコン</key>
+	<string>Ícone</string>
+	<key>アクションメニュー</key>
+	<string>Menu de ações</string>
+	<key>アクションメニュー {0}</key>
+	<string>Menu de ações {0}</string>
+	<key>アクションメニュー {0}（{1}項目）</key>
+	<string>Menu de ações {0} ({1} itens)</string>
+	<key>アクションメニューがありません</key>
+	<string>Nenhum menu de ações</string>
+	<key>アクションメニュー編集</key>
+	<string>Editar menu de ações</string>
+	<key>アクションメニュー（放射メニュー）</key>
+	<string>Menu de ações (menu radial)</string>
+	<key>アクション種類</key>
+	<string>Tipo de ação</string>
+	<key>アクション種類のヘルプ</key>
+	<string>Ajuda sobre tipos de ação</string>
+	<key>アクション種類ガイド</key>
+	<string>Guia de tipos de ação</string>
+	<key>アクセシビリティ</key>
+	<string>Acessibilidade</string>
+	<key>アクセシビリティ / 入力監視</key>
+	<string>Acessibilidade / Monitoramento de Entrada</string>
+	<key>アプリのウィンドウ一覧</key>
+	<string>Janelas do aplicativo</string>
+	<key>アプリを選択</key>
+	<string>Selecionar aplicativo</string>
+	<key>アプリを選択…</key>
+	<string>Selecionar aplicativo…</string>
+	<key>アプリ一覧</key>
+	<string>Lista de aplicativos</string>
+	<key>アプリ内の表示言語を変更します。マウスの割り当ては変わりません。</key>
+	<string>Altera o idioma de exibição do aplicativo. As atribuições do mouse não são alteradas.</string>
+	<key>アプリ別プロファイルを追加</key>
+	<string>Adicionar perfil por aplicativo</string>
+	<key>アプリ起動</key>
+	<string>Abrir aplicativo</string>
+	<key>イベントログはまだありません。「入力確認（変換オフ）」を押すと対象機器の診断イベントが表示されます。</key>
+	<string>Ainda não há registros de eventos. Clique em "Verificação de entrada (remapeamento desativado)" para exibir os eventos de diagnóstico do dispositivo alvo.</string>
+	<key>イベント送信</key>
+	<string>Envio de evento</string>
+	<key>インポート対象の JSON を読み込めませんでした: {0}</key>
+	<string>Não foi possível ler o arquivo JSON para importação: {0}</string>
+	<key>ウィンドウが手動で閉じられました。</key>
+	<string>A janela foi fechada manualmente.</string>
+	<key>ウィンドウを閉じてもメニューバーに常駐します。</key>
+	<string>Permanece ativo na barra de menus mesmo após fechar a janela.</string>
+	<key>ウィンドウ一覧</key>
+	<string>Lista de janelas</string>
+	<key>ウィンドウ一覧の表示を確認してください。</key>
+	<string>Verifique se a lista de janelas está sendo exibida.</string>
+	<key>エンジン状態</key>
+	<string>Status do mecanismo</string>
+	<key>カーソル位置に円形メニューを開き、項目クリックで操作を実行します。外側クリックやEscキーで取り消せます。</key>
+	<string>Abre um menu circular na posição do cursor e executa a ação ao clicar em um item. Clique fora ou pressione Esc para cancelar.</string>
+	<key>キャンセル</key>
+	<string>Cancelar</string>
+	<key>キャンセル（Esc）</key>
+	<string>Cancelar (Esc)</string>
+	<key>キー{0}</key>
+	<string>Tecla {0}</string>
+	<key>キー解放に失敗しました（キーコード: {0}）。</key>
+	<string>Falha ao liberar a tecla (código da tecla: {0}).</string>
+	<key>クリック</key>
+	<string>Clique</string>
+	<key>グローバル設定（すべてのアプリ）は削除できません。</key>
+	<string>As configurações globais (Todos os aplicativos) não podem ser excluídas.</string>
+	<key>コピー</key>
+	<string>Copiar</string>
+	<key>サイドボタンの解放機器を確認できなかったため、操作設定を停止しました。</key>
+	<string>O remapeamento foi interrompido porque não foi possível confirmar o dispositivo ao soltar o botão lateral.</string>
+	<key>システム操作</key>
+	<string>Ação do sistema</string>
+	<key>システム設定で承認が必要です</key>
+	<string>Aprovação necessária nas Configurações do Sistema</string>
+	<key>システム設定を開く</key>
+	<string>Abrir Ajustes do Sistema</string>
+	<key>ショートカット</key>
+	<string>Atalho</string>
+	<key>ショートカットの設定が不正です。</key>
+	<string>A configuração do atalho é inválida.</string>
+	<key>ショートカットを記録</key>
+	<string>Gravar atalho</string>
+	<key>ジェスチャーの距離は5〜500です。</key>
+	<string>A distância do gesto deve estar entre 5 e 500.</string>
+	<key>ジェスチャーはボタンに直接設定してください。</key>
+	<string>Configure o gesto diretamente em um botão.</string>
+	<key>スクロール・ポインター</key>
+	<string>Rolagem e ponteiro</string>
+	<key>スクロール・ポインター（{0}）</key>
+	<string>Rolagem e ponteiro ({0})</string>
+	<key>スクロール倍率</key>
+	<string>Multiplicador de rolagem</string>
+	<key>スクロール設定</key>
+	<string>Configurações de rolagem</string>
+	<key>スリープ前に有効だった割り当ては復帰後に再開します。</key>
+	<string>As atribuições ativas antes do repouso são retomadas ao despertar.</string>
+	<key>ソフト倍率</key>
+	<string>Multiplicador por software</string>
+	<key>デスクトップを表示</key>
+	<string>Mostrar área de trabalho</string>
+	<key>ハードウェア DPI 切替</key>
+	<string>Troca de DPI por hardware</string>
+	<key>ファームウェア更新</key>
+	<string>Atualização de firmware</string>
+	<key>プロファイルが重複しています。</key>
+	<string>Há perfis duplicados.</string>
+	<key>プロファイルは最大 {0} 件まで作成できます。</key>
+	<string>É possível criar no máximo {0} perfis.</string>
+	<key>プロファイルを作成するアプリケーション（.app）を選択してください。</key>
+	<string>Selecione o aplicativo (.app) para criar o perfil.</string>
+	<key>プロファイル名</key>
+	<string>Nome do perfil</string>
+	<key>プロファイル名または速度の設定が不正です。</key>
+	<string>O nome do perfil ou a configuração de velocidade é inválida.</string>
+	<key>プロファイル名を入力してください。</key>
+	<string>Digite o nome do perfil.</string>
+	<key>プロファイル名を変更</key>
+	<string>Renomear perfil</string>
+	<key>プロファイル（{0}/{1}）</key>
+	<string>Perfis ({0}/{1})</string>
+	<key>ページBへ</key>
+	<string>Ir para a página B</string>
+	<key>ホイールの操作をテスト</key>
+	<string>Testar ação da roda</string>
+	<key>ボタン {0}</key>
+	<string>Botão {0}</string>
+	<key>ボタン{0}: 前面={1} / 設定={2} / 操作={3} / 反復={4}</key>
+	<string>Botão {0}: Primeiro plano={1} / Config={2} / Ação={3} / Repetição={4}</string>
+	<key>ボタン{0}の押下を検出しました。</key>
+	<string>Pressionamento do botão {0} detectado.</string>
+	<key>ボタン{0}の操作をテスト</key>
+	<string>Testar ação do botão {0}</string>
+	<key>ボタンを押しながらマウスを上下左右に動かして別々の操作を呼び出します。例：上でMission Control、左右でスペース切替。</key>
+	<string>Mantenha o botão pressionado e mova o mouse para cima, baixo, esquerda ou direita para executar ações diferentes. Ex.: para cima para Mission Control, esquerda/direita para alternar espaços.</string>
+	<key>ボタン一覧（1〜8）</key>
+	<string>Lista de botões (1–8)</string>
+	<key>ボタン割り当て</key>
+	<string>Atribuição de botões</string>
+	<key>ボタン割り当てとスクロール変換が有効です（VID 0x32C2 / PID 0x0012）</key>
+	<string>Atribuição de botões e remapeamento de rolagem ativados (VID 0x32C2 / PID 0x0012)</string>
+	<key>ボタン割り当てのキー送信・システム操作の実行に必要です。</key>
+	<string>Necessário para enviar teclas e executar ações do sistema nas atribuições de botões.</string>
+	<key>ボタン本来の標準動作をそのまま通します。例：進む・戻るや中クリックを既定のまま使う。</key>
+	<string>Mantém a ação padrão original do botão sem alterações. Ex.: usar Avançar/Voltar ou clique do meio como padrão.</string>
+	<key>ボタン番号を調べる入力確認を停止します。</key>
+	<string>Interrompe a verificação de entrada para identificar números de botões.</string>
+	<key>ボタン識別番号: {0}（プロファイル: {1}）</key>
+	<string>ID do botão: {0} (Perfil: {1})</string>
+	<key>ボタン選択ガイド</key>
+	<string>Guia de seleção de botões</string>
+	<key>ポインター補正を停止しました。設定を変更して再試行してください。</key>
+	<string>A correção do ponteiro foi interrompida. Altere as configurações e tente novamente.</string>
+	<key>ポインター速度</key>
+	<string>Velocidade do ponteiro</string>
+	<key>ポインター速度を元に戻しました。</key>
+	<string>Velocidade original do ponteiro restaurada.</string>
+	<key>ポインター速度を適用しました。</key>
+	<string>Velocidade do ponteiro aplicada.</string>
+	<key>ポインター速度を適用できませんでした。設定または競合を確認してください。</key>
+	<string>Não foi possível aplicar a velocidade do ponteiro. Verifique as configurações ou conflitos.</string>
+	<key>ポインター速度（ソフト倍率）</key>
+	<string>Velocidade do ponteiro (multiplicador por software)</string>
+	<key>マウスの割り当てを有効にしたまま確認できます。</key>
+	<string>Você pode verificar mantendo as atribuições do mouse ativadas.</string>
+	<key>マウスボタン</key>
+	<string>Botão do mouse</string>
+	<key>マウスボタン {0}</key>
+	<string>Botão do mouse {0}</string>
+	<key>マウスボタンは1〜8を指定してください。</key>
+	<string>Especifique um botão do mouse de 1 a 8.</string>
+	<key>マウス本来の標準動作をそのまま実行します。</key>
+	<string>Executa a ação padrão original do mouse sem alterações.</string>
+	<key>メニューの参照または入れ子が不正です。</key>
+	<string>Referência ou aninhamento de menu inválido.</string>
+	<key>メニューの名前は1〜24文字です。</key>
+	<string>O nome do menu deve ter entre 1 e 24 caracteres.</string>
+	<key>メニューは重複のない2〜8項目です。</key>
+	<string>O menu deve ter entre 2 e 8 itens sem duplicatas.</string>
+	<key>メニューを削除</key>
+	<string>Excluir menu</string>
+	<key>メニュー一覧</key>
+	<string>Lista de menus</string>
+	<key>メニュー数または識別子が不正です。</key>
+	<string>Número de menus ou identificador inválido.</string>
+	<key>ログイン時に起動</key>
+	<string>Iniciar ao fazer login</string>
+	<key>ログイン時の起動設定を変更できませんでした: {0}</key>
+	<string>Não foi possível alterar a configuração de inicialização ao fazer login: {0}</string>
+	<key>ログイン項目の状態</key>
+	<string>Status do item de início</string>
+	<key>ログイン項目の設定を開く</key>
+	<string>Abrir configurações de itens de início</string>
+	<key>・</key>
+	<string>•</string>
+	<key>・本アプリは完全ローカルで動作し、外部サーバーへの通信やクラウドアカウント連携を行いません。</key>
+	<string>• Este aplicativo funciona totalmente de forma local, sem comunicação com servidores externos nem integração com contas na nuvem.</string>
+	<key>・複数 PC 間の自動切替（Flow 相当）や機械式ホイールのハードウェア制御は、この Mac 単体での同等動作を保証しません。</key>
+	<string>• A alternância automática entre vários PCs (equivalente ao Flow) e o controle por hardware da roda mecânica não têm funcionamento equivalente garantido neste Mac isoladamente.</string>
+	<key>一時停止中</key>
+	<string>Pausado</string>
+	<key>上</key>
+	<string>Cima</string>
+	<key>上書きしてインポート</key>
+	<string>Sobrescrever e importar</string>
+	<key>下</key>
+	<string>Baixo</string>
+	<key>不足: {0}</key>
+	<string>Ausente: {0}</string>
+	<key>中央クリック（仮）</key>
+	<string>Clique do meio (provisório)</string>
+	<key>今すぐ更新</key>
+	<string>Atualizar agora</string>
+	<key>何もしない</key>
+	<string>Não fazer nada</string>
+	<key>保存先パス</key>
+	<string>Caminho de salvamento</string>
+	<key>保持中アクション</key>
+	<string>Ação mantida</string>
+	<key>入力を確認しています</key>
+	<string>Verificando entrada</string>
+	<key>入力監視</key>
+	<string>Monitoramento de Entrada</string>
+	<key>入力監視が繰り返し停止したため、一時停止しました。</key>
+	<string>Pausado porque o Monitoramento de Entrada foi interrompido repetidamente.</string>
+	<key>入力監視を再開しました。</key>
+	<string>Monitoramento de Entrada retomado.</string>
+	<key>入力監視を開始できません。権限を確認してください。</key>
+	<string>Não foi possível iniciar o Monitoramento de Entrada. Verifique as permissões.</string>
+	<key>入力確認のヘルプ</key>
+	<string>Ajuda da verificação de entrada</string>
+	<key>入力確認はボタンの番号を調べるための機能で、割り当てを実行しません。割り当てを試すには右上の「変換」を有効にしてください。</key>
+	<string>A verificação de entrada serve apenas para identificar o número dos botões e não executa atribuições. Para testar as atribuições, ative "Remapeamento" no canto superior direito.</string>
+	<key>入力確認は番号の識別だけです。割り当てを試すには右上の「変換」を有効にしてください。</key>
+	<string>A verificação de entrada faz apenas a identificação dos números. Para testar as atribuições, ative "Remapeamento" no canto superior direito.</string>
+	<key>入力確認を停止</key>
+	<string>Parar verificação de entrada</string>
+	<key>入力確認中（変換オフ）</key>
+	<string>Verificando entrada (remapeamento desativado)</string>
+	<key>入力確認（変換オフ）</key>
+	<string>Verificação de entrada (remapeamento desativado)</string>
+	<key>共通設定1件を含め、プロファイルは32件まで設定できます。</key>
+	<string>É possível configurar até 32 perfis, incluindo 1 configuração global.</string>
+	<key>共通設定を使う</key>
+	<string>Usar configuração global</string>
+	<key>再生 / 一時停止</key>
+	<string>Reproduzir / Pausar</string>
+	<key>再読み込み</key>
+	<string>Recarregar</string>
+	<key>初期設定に戻しますか？</key>
+	<string>Restaurar configurações padrão?</string>
+	<key>初期設定に戻す</key>
+	<string>Restaurar padrão</string>
+	<key>初期設定へ戻しました（変換は無効です）。</key>
+	<string>Configurações padrão restauradas (o remapeamento está desativado).</string>
+	<key>判定距離（しきい値）</key>
+	<string>Distância de detecção (limite)</string>
+	<key>別のマウスボタン入力として動作させます。例：サイドボタンに中クリックや右クリックを割り当てる。</key>
+	<string>Faz o botão agir como outro botão do mouse. Ex.: atribuir clique do meio ou clique direito a um botão lateral.</string>
+	<key>利用可能なアクションメニューがありません。</key>
+	<string>Não há menus de ações disponíveis.</string>
+	<key>削除</key>
+	<string>Excluir</string>
+	<key>前回有効だった割り当てだけを起動時に再開します。明示的に停止した場合、入力確認中、権限がない場合、設定が壊れている場合は自動で有効にしません。</key>
+	<string>Retoma ao iniciar apenas as atribuições que estavam ativas anteriormente. Não ativa automaticamente se você parou explicitamente, durante a verificação de entrada, sem permissões ou se a configuração estiver corrompida.</string>
+	<key>割り当てが有効です。ボタンを押すと設定した操作を実行します。</key>
+	<string>As atribuições estão ativas. Pressionar um botão executará a ação configurada.</string>
+	<key>割り当て動作中</key>
+	<string>Atribuições ativas</string>
+	<key>右</key>
+	<string>Direita</string>
+	<key>右の操作スペース</key>
+	<string>Espaço à direita</string>
+	<key>右クリック（仮）</key>
+	<string>Clique direito (provisório)</string>
+	<key>合成イベント: phase={0} code={1} chars={2} flags={3}</key>
+	<string>Evento sintético: phase={0} code={1} chars={2} flags={3}</string>
+	<key>合成キーとボタンを解放し、すべての入力を通常動作へ戻しました。</key>
+	<string>Teclas e botões sintetizados foram liberados e todas as entradas voltaram ao comportamento padrão.</string>
+	<key>合成キーを解放できなかったため、操作設定を停止しました。</key>
+	<string>A configuração de ações foi interrompida porque não foi possível liberar uma tecla sintética.</string>
+	<key>名前を反映</key>
+	<string>Aplicar nome</string>
+	<key>名前を変更</key>
+	<string>Renomear</string>
+	<key>変換: オフ</key>
+	<string>Remapeamento: desativado</string>
+	<key>変換: 一時停止</key>
+	<string>Remapeamento: pausado</string>
+	<key>変換: 有効</key>
+	<string>Remapeamento: ativado</string>
+	<key>変換を一時停止</key>
+	<string>Pausar remapeamento</string>
+	<key>変換を停止</key>
+	<string>Parar remapeamento</string>
+	<key>変換を有効にする</key>
+	<string>Ativar remapeamento</string>
+	<key>変換有効</key>
+	<string>Remapeamento ativo</string>
+	<key>変更</key>
+	<string>Alterar</string>
+	<key>実行</key>
+	<string>Executar</string>
+	<key>実行中の複数操作は一時停止や中断操作でキャンセルできます。待ち時間は {0}〜{1} ms で指定します。</key>
+	<string>Múltiplas ações em execução podem ser canceladas pausando ou interrompendo. Defina o tempo de espera entre {0} e {1} ms.</string>
+	<key>対象: {0}</key>
+	<string>Alvo: {0}</string>
+	<key>対象一致数</key>
+	<string>Correspondências do alvo</string>
+	<key>対象機器だけの操作設定を開始しました。</key>
+	<string>Remapeamento iniciado apenas para o dispositivo alvo.</string>
+	<key>左</key>
+	<string>Esquerda</string>
+	<key>左の操作スペース</key>
+	<string>Espaço à esquerda</string>
+	<key>左クリック（仮）</key>
+	<string>Clique esquerdo (provisório)</string>
+	<key>待ち時間は0〜2000ミリ秒です。</key>
+	<string>O tempo de espera deve estar entre 0 e 2000 milissegundos.</string>
+	<key>待機: {0} ms</key>
+	<string>Aguardar: {0} ms</string>
+	<key>感度係数</key>
+	<string>Fator de sensibilidade</string>
+	<key>戻る</key>
+	<string>Voltar</string>
+	<key>戻るの操作をテスト</key>
+	<string>Testar ação Voltar</string>
+	<key>戻る操作の受信を確認できませんでした（未受信）。</key>
+	<string>Não foi possível confirmar o recebimento da ação Voltar (não recebido).</string>
+	<key>戻る操作を受信しました。</key>
+	<string>Ação Voltar recebida.</string>
+	<key>手順 {0}</key>
+	<string>Passo {0}</string>
+	<key>手順を追加</key>
+	<string>Adicionar passo</string>
+	<key>手順一覧（{0}/{1}）</key>
+	<string>Lista de passos ({0}/{1})</string>
+	<key>押しながら動かす</key>
+	<string>Segurar e mover</string>
+	<key>押しながら動かす（ジェスチャー）</key>
+	<string>Segurar e mover (gesto)</string>
+	<key>押下</key>
+	<string>Pressionamento</string>
+	<key>押下・待機中の処理数</key>
+	<string>Processos pressionados / em espera</string>
+	<key>指定したアプリを起動または最前面に切り替えます。例：ブラウザやメモアプリを一押しで開く。</key>
+	<string>Abre o aplicativo especificado ou o traz para o primeiro plano. Ex.: abrir o navegador ou um aplicativo de notas com um clique.</string>
+	<key>指定した修飾キーとキーの組み合わせを送信します。例：⌘+Cでコピー、⌘+Shift+4で画面撮影。</key>
+	<string>Envia a combinação de teclas modificadoras e tecla especificada. Ex.: ⌘+C para copiar, ⌘+Shift+4 para capturar a tela.</string>
+	<key>接続中</key>
+	<string>Conectado</string>
+	<key>接続状態</key>
+	<string>Status da conexão</string>
+	<key>操作の入れ子は4階層までです。</key>
+	<string>O aninhamento de ações é limitado a 4 níveis.</string>
+	<key>操作の動作テスト</key>
+	<string>Teste de funcionamento de ações</string>
+	<key>操作の動作テストを開く</key>
+	<string>Abrir teste de funcionamento de ações</string>
+	<key>操作テストの前提条件を満たしていません。</key>
+	<string>Os pré-requisitos para o teste de ações não foram atendidos.</string>
+	<key>操作テストの送信要求: {0}件、生成失敗: {1}件</key>
+	<string>Solicitações de envio do teste de ações: {0}, falhas de geração: {1}</string>
+	<key>操作テスト用のイベントを生成できません。</key>
+	<string>Não é possível gerar eventos para o teste de ações.</string>
+	<key>新しいメニューを作成</key>
+	<string>Criar novo menu</string>
+	<key>方向: {0}</key>
+	<string>Direção: {0}</string>
+	<key>既存設定ファイルを保護しています</key>
+	<string>Arquivo de configurações existente protegido</string>
+	<key>既定（削除不可）</key>
+	<string>Padrão (não removível)</string>
+	<key>日本語</key>
+	<string>日本語</string>
+	<key>書き出しに失敗しました: {0}</key>
+	<string>Falha ao exportar: {0}</string>
+	<key>最近の診断イベント（{0} 件）</key>
+	<string>Eventos de diagnóstico recentes ({0})</string>
+	<key>未接続</key>
+	<string>Desconectado</string>
+	<key>未登録</key>
+	<string>Não registrado</string>
+	<key>未確認のため操作非対応</key>
+	<string>Sem suporte de controle por não ter sido verificado</string>
+	<key>未確認のハードウェア機能と対応範囲</key>
+	<string>Recursos de hardware não verificados e escopo de suporte</string>
+	<key>未許可</key>
+	<string>Não permitido</string>
+	<key>検証ページ {0}</key>
+	<string>Página de verificação {0}</string>
+	<key>標準メニューを作成</key>
+	<string>Criar menu padrão</string>
+	<key>標準名（仮）: 1〜3 / 番号: 4〜8</key>
+	<string>Nomes padrão (provisórios): 1–3 / Números: 4–8</string>
+	<key>権限の設定が必要です</key>
+	<string>Configuração de permissões necessária</string>
+	<key>権限・設定管理</key>
+	<string>Permissões e gerenciamento de configurações</string>
+	<key>権限・設定管理・対応範囲</key>
+	<string>Permissões, configurações e escopo de suporte</string>
+	<key>権限状態</key>
+	<string>Status das permissões</string>
+	<key>横スクロールの方向を反転する</key>
+	<string>Inverter direção da rolagem horizontal</string>
+	<key>機器: {0}</key>
+	<string>Dispositivo: {0}</string>
+	<key>消音</key>
+	<string>Silenciar</string>
+	<key>滑らかスクロールを有効にする</key>
+	<string>Ativar rolagem suave</string>
+	<key>照合</key>
+	<string>Correspondência</string>
+	<key>物理ボタンを押さずに、設定した操作のOS受信を確認します。</key>
+	<string>Verifica o recebimento pelo SO da ação configurada sem pressionar um botão físico.</string>
+	<key>物理配置の推測は行わず、対象機器の押下検出時に番号を強調表示します。</key>
+	<string>Não presume a disposição física; destaca o número quando detecta o pressionamento no dispositivo alvo.</string>
+	<key>状態: {0}（変換を有効にするまで全ボタンは通常動作です）</key>
+	<string>Status: {0} (todos os botões mantêm a ação padrão até o remapeamento ser ativado)</string>
+	<key>現在の変換（割り当ての実行）を停止します。</key>
+	<string>Interrompe o remapeamento atual (execução de atribuições).</string>
+	<key>現在の設定で上書き保存</key>
+	<string>Sobrescrever com as configurações atuais</string>
+	<key>現在の設定に検証エラーがあるため書き出せません: {0}</key>
+	<string>Não é possível exportar porque há erros de validação nas configurações atuais: {0}</string>
+	<key>現在の設定を保存しました。</key>
+	<string>Configurações atuais salvas.</string>
+	<key>画面を撮影</key>
+	<string>Capturar tela</string>
+	<key>登録先を確認できません。オンにすると登録を試みます。</key>
+	<string>Não é possível verificar o destino de registro. Ativar esta opção tentará realizar o registro.</string>
+	<key>登録済み</key>
+	<string>Registrado</string>
+	<key>確認不可</key>
+	<string>Não verificável</string>
+	<key>简体中文</key>
+	<string>简体中文</string>
+	<key>範囲を選んでスクリーンショット</key>
+	<string>Captura de tela de área selecionada</string>
+	<key>約0.5秒ごとに状態を更新します。入力確認は識別のみ（変換オフ）、割り当てのテストは右上の「変換」を有効にして行います。</key>
+	<string>O status é atualizado aproximadamente a cada 0,5 segundo. A verificação de entrada faz apenas a identificação (remapeamento desativado); para testar atribuições, ative "Remapeamento" no canto superior direito.</string>
+	<key>終了</key>
+	<string>Encerrar</string>
+	<key>編集中プロファイル: {0}</key>
+	<string>Perfil em edição: {0}</string>
+	<key>編集中プロファイルのヘルプ</key>
+	<string>Ajuda do perfil em edição</string>
+	<key>縦スクロールの方向を反転する</key>
+	<string>Inverter direção da rolagem vertical</string>
+	<key>自動起動・常駐</key>
+	<string>Inicialização automática e segundo plano</string>
+	<key>自己確認に未対応のアクションです: {0}</key>
+	<string>Ação não compatível com a autoverificação: {0}</string>
+	<key>自己確認の送信要求が失敗しました（送信 {0}件 / 失敗 {1}件）。</key>
+	<string>Falha na solicitação de envio da autoverificação (enviadas: {0} / falhas: {1}).</string>
+	<key>自己確認はキャンセルされました。</key>
+	<string>A autoverificação foi cancelada.</string>
+	<key>自己確認は拒否されました: {0}</key>
+	<string>A autoverificação foi rejeitada: {0}</string>
+	<key>自己確認ウィンドウで戻る操作の受信を確認しました。</key>
+	<string>Recebimento da ação Voltar confirmado na janela de autoverificação.</string>
+	<key>自己確認ウィンドウで閉じる操作の受信を確認しました。</key>
+	<string>Recebimento da ação Fechar confirmado na janela de autoverificação.</string>
+	<key>自己確認ウィンドウの閉鎖を確認しました。</key>
+	<string>Fechamento da janela de autoverificação confirmado.</string>
+	<key>表示するメニュー</key>
+	<string>Menu a exibir</string>
+	<key>表示名</key>
+	<string>Nome de exibição</string>
+	<key>表示言語</key>
+	<string>Idioma de exibição</string>
+	<key>複数のキー入力や待機を最大16操作まで順番に自動実行します。例：全選択→コピー→別タブへ移動を連続実行する。</key>
+	<string>Executa automaticamente em sequência até 16 entradas de teclas ou esperas. Ex.: selecionar tudo → copiar → mudar para outra aba em sequência.</string>
+	<key>複数の操作（{0}手順）</key>
+	<string>Múltiplas ações ({0} passos)</string>
+	<key>複数の操作（シーケンス）</key>
+	<string>Múltiplas ações (sequência)</string>
+	<key>複数操作は1〜16手順です。</key>
+	<string>Múltiplas ações devem ter de 1 a 16 passos.</string>
+	<key>複数操作は展開後16操作・合計待ち時間32秒までです。</key>
+	<string>Múltiplas ações suportam até 16 operações após expansão e até 32 segundos de tempo total de espera.</string>
+	<key>要確認</key>
+	<string>Verificação necessária</string>
+	<key>解放</key>
+	<string>Liberação</string>
+	<key>解放入力の機器を確認できなかったため、操作設定を停止しました。</key>
+	<string>O remapeamento foi interrompido porque não foi possível confirmar o dispositivo na entrada de liberação.</string>
+	<key>記録をキャンセル</key>
+	<string>Cancelar gravação</string>
+	<key>記録ボタンを押した間だけこの画面でキーコードと修飾キーを取得します。</key>
+	<string>O código da tecla e as teclas modificadoras são capturados nesta tela apenas enquanto o botão de gravação estiver ativo.</string>
+	<key>設定 JSON を読み込む</key>
+	<string>Carregar JSON de configurações</string>
+	<key>設定したいキーの組み合わせを押してください（Esc でキャンセル）。</key>
+	<string>Pressione a combinação de teclas desejada (Esc para cancelar).</string>
+	<key>設定の反映に失敗しました: {0}</key>
+	<string>Falha ao aplicar as configurações: {0}</string>
+	<key>設定の検証に失敗しました: {0}</key>
+	<string>Falha ao validar as configurações: {0}</string>
+	<key>設定を JSON として書き出す</key>
+	<string>Exportar configurações como JSON</string>
+	<key>設定をインポートして保存しました。</key>
+	<string>Configurações importadas e salvas.</string>
+	<key>設定をインポートしますか？</key>
+	<string>Importar configurações?</string>
+	<key>設定を保存</key>
+	<string>Salvar configurações</string>
+	<key>設定を保存できませんでした: {0}</key>
+	<string>Não foi possível salvar as configurações: {0}</string>
+	<key>設定を変更せず、対象機器の入力を確認しています。</key>
+	<string>Verificando as entradas do dispositivo alvo sem alterar as configurações.</string>
+	<key>設定を書き出しました: {0}</key>
+	<string>Configurações exportadas: {0}</string>
+	<key>設定を開く</key>
+	<string>Abrir configurações</string>
+	<key>設定ファイルの保存に失敗しました: {0}</key>
+	<string>Falha ao salvar o arquivo de configurações: {0}</string>
+	<key>設定ファイルの読み込みまたは検証に失敗したため、既存のファイルは変更せず初期設定で起動しました。理由: {0}</key>
+	<string>Falha ao carregar ou validar o arquivo de configurações; o aplicativo iniciou com as configurações padrão sem alterar o arquivo existente. Motivo: {0}</string>
+	<key>設定ファイルを再読み込みしました。</key>
+	<string>Arquivo de configurações recarregado.</string>
+	<key>設定ファイル（JSON）</key>
+	<string>Arquivo de configurações (JSON)</string>
+	<key>設定メニュー</key>
+	<string>Menu de configurações</string>
+	<key>許可を要求</key>
+	<string>Solicitar permissão</string>
+	<key>許可ダイアログを表示</key>
+	<string>Exibir diálogo de permissão</string>
+	<key>許可済み</key>
+	<string>Permitido</string>
+	<key>診断・入力確認</key>
+	<string>Diagnóstico e verificação de entrada</string>
+	<key>診断用の読み取り確認を実行中です。変換は一時停止しています。</key>
+	<string>Executando verificação de leitura para diagnóstico. O remapeamento está pausado.</string>
+	<key>説明を表示</key>
+	<string>Mostrar explicação</string>
+	<key>識別のみ（変換オフ）</key>
+	<string>Somente identificação (remapeamento desativado)</string>
+	<key>貼り付け</key>
+	<string>Colar</string>
+	<key>起動するアプリが見つかりません。</key>
+	<string>O aplicativo a ser aberto não foi encontrado.</string>
+	<key>起動するアプリの絶対パスを指定してください。</key>
+	<string>Especifique o caminho absoluto do aplicativo a ser aberto.</string>
+	<key>起動するアプリを選択</key>
+	<string>Selecionar aplicativo para abrir</string>
+	<key>起動時に前回の有効状態を復元</key>
+	<string>Restaurar o estado ativo anterior ao iniciar</string>
+	<key>追加</key>
+	<string>Adicionar</string>
+	<key>送信するボタン</key>
+	<string>Botão a enviar</string>
+	<key>送信要求 {0}件。OSの受信を確認中です。</key>
+	<string>{0} solicitação(ões) de envio. Verificando o recebimento pelo SO.</string>
+	<key>透過数</key>
+	<string>Repassadas</string>
+	<key>通常の動作</key>
+	<string>Ação padrão</string>
+	<key>通常動作に戻す</key>
+	<string>Restaurar ação padrão</string>
+	<key>進む</key>
+	<string>Avançar</string>
+	<key>選択</key>
+	<string>Selecionar</string>
+	<key>選択したアプリから Bundle ID を読み取れませんでした。</key>
+	<string>Não foi possível ler o Bundle ID do aplicativo selecionado.</string>
+	<key>選択中</key>
+	<string>Selecionado</string>
+	<key>配置図は仮。押して識別番号を確認してください</key>
+	<string>Diagrama provisório. Pressione o botão para confirmar o número de identificação</string>
+	<key>閉じる</key>
+	<string>Fechar</string>
+	<key>閉じるの操作をテスト</key>
+	<string>Testar ação Fechar</string>
+	<key>閉じる操作の受信を確認できませんでした（未受信）。</key>
+	<string>Não foi possível confirmar o recebimento da ação Fechar (não recebido).</string>
+	<key>閉じる操作を受信しました。</key>
+	<string>Ação Fechar recebida.</string>
+	<key>電池残量の取得</key>
+	<string>Obtenção do nível de bateria</string>
+	<key>音量を上げる</key>
+	<string>Aumentar volume</string>
+	<key>音量を下げる</key>
+	<string>Diminuir volume</string>
+	<key>項目 {0}</key>
+	<string>Item {0}</string>
+	<key>項目を追加</key>
+	<string>Adicionar item</string>
+	<key>項目数: {0}（{1}〜{2}項目）。メニュー項目内にジェスチャーや入れ子の放射メニューは設定できません。</key>
+	<string>Itens: {0} ({1} a {2} itens). Não é possível configurar gestos nem menus radiais aninhados dentro de itens de menu.</string>
+</dict>
+</plist>

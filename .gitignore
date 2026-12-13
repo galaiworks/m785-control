@@ -1,0 +1,27 @@
+# 個人設定・認証情報・生成物は公開しない。
+.build/
+.swiftpm/
+staging/
+dist/
+artifacts/
+review/
+testing/
+*.app/
+*.dmg
+*.zip
+*.dSYM/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.p12
+*.pfx
+*.cer
+*.certSigningRequest
+*.key
+*.pem
+*.keychain*
+settings.json
+pointer-recovery.json
+*.log
